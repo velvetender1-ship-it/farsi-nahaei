@@ -1,0 +1,5066 @@
+[
+  {
+    "id": "G-1",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "پوییدن",
+    "wordPlain": "پوییدن",
+    "meaning": "حرکت به سوی مقصدی برای به دست آوردن و جست وجوی چیزی، تلاش، رفتن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-2",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "ثنا",
+    "wordPlain": "ثنا",
+    "meaning": "ستایش، سپاس",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-3",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "جزا",
+    "wordPlain": "جزا",
+    "meaning": "پاداش کار نیک",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-4",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "جلال",
+    "wordPlain": "جلال",
+    "meaning": "بزرگواری، شکوه، از صفات خداوند که به مقام کبریایی او اشاره دارد.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-5",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "جود",
+    "wordPlain": "جود",
+    "meaning": "بخشش، سخاوت کَرَم",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-6",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "حکیم",
+    "wordPlain": "حکیم",
+    "meaning": "دانا به همه چیز، دانای راست کردار، از نام‌های خداوند تعالی؛ بدین معنا که همۀ کارهای خداوند از روی دلیل و برهان است و کار بیهوده انجام نمی‌دهد.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-7",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "رحیم",
+    "wordPlain": "رحیم",
+    "meaning": "بسیار مهربان از نام‌ها و صفات خداوند",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-8",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "روی",
+    "wordPlain": "روی",
+    "meaning": "مجازاً امکان، چاره",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-9",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "سرور",
+    "wordPlain": "سرور",
+    "meaning": "شادی، خوشحالی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-10",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "سزا",
+    "wordPlain": "سزا",
+    "meaning": "سزاوار، شایسته، لایق",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-11",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "شِبه",
+    "wordPlain": "شبه",
+    "meaning": "مانند، مِثل، همسان",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L1-Q4",
+        "examDate": "دی ۱۴۰۰",
+        "lessonNum": 1
+      }
+    ]
+  },
+  {
+    "id": "G-12",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "عزّ",
+    "wordPlain": "عز",
+    "meaning": "ارجمندی، گرامی شدن، مقابل ذُل",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-13",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "فضل",
+    "wordPlain": "فضل",
+    "meaning": "بخشش، کَرَم",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-14",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "کریم",
+    "wordPlain": "کریم",
+    "meaning": "بسیار بخشنده، بخشاینده، از نام‌ها و صفات خداوند",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-15",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "مَلِک",
+    "wordPlain": "ملک",
+    "meaning": "پادشاه، خداوند",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-16",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "نماینده",
+    "wordPlain": "نماینده",
+    "meaning": "آن که آشکار و هویدا می‌کند، نشان دهنده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-17",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "وهم",
+    "wordPlain": "وهم",
+    "meaning": "پندار، تصوّر، خیال",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-18",
+    "lessonNum": 0,
+    "lessonTitle": "ستایش: ملکا، ذکر تو گویم",
+    "sectionLabel": "ستایش: ملکا، ذکر تو گویم",
+    "word": "یقین",
+    "wordPlain": "یقین",
+    "meaning": "بی شبهه و شک بودن، امری که واضح و ثابت شده باشد.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-19",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "اعراض",
+    "wordPlain": "اعراض",
+    "meaning": "روی گرداندن از کسی یا چیزی، روی گردانی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-20",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "اِنابت",
+    "wordPlain": "انابت",
+    "meaning": "بازگشت به سوی خدا، توبه، پشیمانی",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L1-Q6",
+        "examDate": "خرداد ۹۹",
+        "lessonNum": 1
+      }
+    ]
+  },
+  {
+    "id": "G-21",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "انبساط",
+    "wordPlain": "انبساط",
+    "meaning": "حالتی که در آن، احساس بیگانگی و ملاحظه و رودربایستی نباشد؛ خودمانی شدن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-22",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "باسق",
+    "wordPlain": "باسق",
+    "meaning": "بلند، بالیده",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L1-Q3",
+        "examDate": "شهریور ۹۹، شهریور ۱۴۰۰",
+        "lessonNum": 1
+      }
+    ]
+  },
+  {
+    "id": "G-23",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "بنات",
+    "wordPlain": "بنات",
+    "meaning": "جِ بنت، دختران",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-24",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "بَنان",
+    "wordPlain": "بنان",
+    "meaning": "سرانگشت، انگشت",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L16-Q2",
+        "examDate": "خرداد ۱۴۰۲",
+        "lessonNum": 16
+      }
+    ]
+  },
+  {
+    "id": "G-25",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "تاک",
+    "wordPlain": "تاک",
+    "meaning": "درخت انگور، رَز",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-26",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "تتمّه",
+    "wordPlain": "تتمه",
+    "meaning": "باقی مانده؛ تتمّۀ دور زمان: مایۀ تمامی و کمال گردش روزگار، مایۀ تمامی و کمال دورِ زمان رسالت",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-27",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "تحفه",
+    "wordPlain": "تحفه",
+    "meaning": "هدیه، ارمغان",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-28",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "تحیّر",
+    "wordPlain": "تحیر",
+    "meaning": "سرگشتگی، سرگردانی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-29",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "تضرّع",
+    "wordPlain": "تضرع",
+    "meaning": "زاری کردن، التماس کردن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-30",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "تقصیر",
+    "wordPlain": "تقصیر",
+    "meaning": "گناه،کوتاهی کوتاهی کردن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-31",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "جسیم",
+    "wordPlain": "جسیم",
+    "meaning": "خوش اندام",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-32",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "حِلیه",
+    "wordPlain": "حلیه",
+    "meaning": "زیور، زینت",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-33",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "خوان",
+    "wordPlain": "خوان",
+    "meaning": "سفره، سفرۀ فراخ و گشاده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-34",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "دایه",
+    "wordPlain": "دایه",
+    "meaning": "زنی که به جای مادر به کودک شیر می‌دهد یا از او پرستاری می‌کند.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-35",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "ربیع",
+    "wordPlain": "ربیع",
+    "meaning": "بهار",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-36",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "روزی",
+    "wordPlain": "روزی",
+    "meaning": "رزق، مقدار خوراک یا وجه معاش که هر کس فارسی روزانه به دست می‌آورد یا به او می‌رسد. 3",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-37",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "شفیع",
+    "wordPlain": "شفیع",
+    "meaning": "شفاعت کننده، پایمرد 167",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-38",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "شهد",
+    "wordPlain": "شهد",
+    "meaning": "عسل؛ شهد فایق: عسل خالص",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-39",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "صفوت",
+    "wordPlain": "صفوت",
+    "meaning": "برگزیده، برگزیده از افراد بشر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-40",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "عاکفان",
+    "wordPlain": "عاکفان",
+    "meaning": "جِ عاکف، کسانی که در مدّتی معیّن در مسجد بمانند و به عبادت پردازند.",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L1-Q5",
+        "examDate": "دی ۹۹",
+        "lessonNum": 1
+      }
+    ]
+  },
+  {
+    "id": "G-41",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "عزَّ وَ جَلّ",
+    "wordPlain": "عز و جل",
+    "meaning": "گرامی، بزرگ و بلندمرتبه است؛ بعد از ذکر نام خداوند به کار می‌رود.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-42",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "عُصاره",
+    "wordPlain": "عصاره",
+    "meaning": "آبی که از فشردن میوه یا چیز دیگر به دست آورند؛ افشره، شیره",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-43",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "فاحش",
+    "wordPlain": "فاحش",
+    "meaning": "آشکار، واضح",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-44",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "فایق",
+    "wordPlain": "فایق",
+    "meaning": "برگزیده، برتر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-45",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "فرّاش",
+    "wordPlain": "فراش",
+    "meaning": "فرش گستر، گسترندۀ فرش",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-46",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "قبا",
+    "wordPlain": "قبا",
+    "meaning": "جامه جامه ای که از سوی پیش باز است و پس از پوشیدن دو طرف پیش را با دکمه به هم پیوندند.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-47",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "قدوم",
+    "wordPlain": "قدوم",
+    "meaning": "آمدن، قدم نهادن، فرارسیدن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-48",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "قسیم",
+    "wordPlain": "قسیم",
+    "meaning": "صاحب جمال",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-49",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "کاینات",
+    "wordPlain": "کاینات",
+    "meaning": "جِ کاینه، همۀ موجودات جهان",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-50",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "کرامت کردن",
+    "wordPlain": "کرامت کردن",
+    "meaning": "عطا کردن، بخشیدن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-51",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "مراقبت",
+    "wordPlain": "مراقبت",
+    "meaning": "در اصطلاح عرفانی، کمال توجّه بنده به حق و یقین بر اینکه خداوند در همۀ احوال، عالِم بر ضمیر اوست؛ نگاه داشتن دل از توجّه به غیرِحق",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-52",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "مزید",
+    "wordPlain": "مزید",
+    "meaning": "افزونی، زیادی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-53",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "مُطاع",
+    "wordPlain": "مطاع",
+    "meaning": "فرمانروا، اطاعت شده، کسی که دیگری فرمان او را می‌بَرَد.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-54",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "معاملت",
+    "wordPlain": "معاملت",
+    "meaning": "اعمال عبادی، احکام و عبادات شرعی، در متن درس، مقصود همان کار مراقبت و مکاشفت است.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-55",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "معترف",
+    "wordPlain": "معترف",
+    "meaning": "اقرارکننده، اعتراف کننده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-56",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "مَفخر",
+    "wordPlain": "مفخر",
+    "meaning": "هر چه بدان فخر کنند و بنازند؛ مایۀ افتخار",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-57",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "مفرِّح",
+    "wordPlain": "مفرح",
+    "meaning": "شادی بخش، فرح انگیز",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-58",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "مکاشفت",
+    "wordPlain": "مکاشفت",
+    "meaning": "کشف کردن و آشکارساختن، در اصطلاح فارسی 3 عرفانی، پی. بردن به حقایق است",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-59",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "منسوب",
+    "wordPlain": "منسوب",
+    "meaning": "نسبت داده شده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-60",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "منّت",
+    "wordPlain": "منت",
+    "meaning": "سپاس، شُکر، نیکویی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-61",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "منکَر",
+    "wordPlain": "منکر",
+    "meaning": "زشت، ناپسند",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-62",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "موسم",
+    "wordPlain": "موسم",
+    "meaning": "فصل، هنگام، زمان",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-63",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "ناموس",
+    "wordPlain": "ناموس",
+    "meaning": "آبرو، شرافت",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-64",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "نبات",
+    "wordPlain": "نبات",
+    "meaning": "گیاه، رُستنی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-65",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "نبی",
+    "wordPlain": "نبی",
+    "meaning": "پیغمبر، پیام آور، رسول",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-66",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "نسیم",
+    "wordPlain": "نسیم",
+    "meaning": "خوش بو",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-67",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "واصفان",
+    "wordPlain": "واصفان",
+    "meaning": "جِ واصف، وصف کنندگان، ستایندگان",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-68",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "ورق",
+    "wordPlain": "ورق",
+    "meaning": "برگ",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-69",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "وسیم",
+    "wordPlain": "وسیم",
+    "meaning": "دارای نشان پیامبری",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-70",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "وظیفه",
+    "wordPlain": "وظیفه",
+    "meaning": "مقرّری، وجه معاش",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-71",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: گمان",
+    "word": "وظیفۀ روزی",
+    "wordPlain": "وظیفۀ روزی",
+    "meaning": "رزق مقرّر و معیّن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-72",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "ادیب",
+    "wordPlain": "ادیب",
+    "meaning": "آداب دان، ادب شناس، سخن دان، معلّم و مربّی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-73",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "افسار",
+    "wordPlain": "افسار",
+    "meaning": "تسمه و ریسمانی که به سر وگردن اسب و الاغ و... می‌بندند.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-74",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "اکراه",
+    "wordPlain": "اکراه",
+    "meaning": "ناخوشایندبودن، ناخوشایند داشتن امری",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-75",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "تزویر",
+    "wordPlain": "تزویر",
+    "meaning": "نیرنگ، دورویی، ریاکاری",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-76",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "حد",
+    "wordPlain": "حد",
+    "meaning": "کیفر و مجازات شرعی برای گناهکار و مجرم",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-77",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "خمّار",
+    "wordPlain": "خمار",
+    "meaning": "مِی فروش",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L2-Q1",
+        "examDate": "خرداد ۹۹",
+        "lessonNum": 2
+      }
+    ]
+  },
+  {
+    "id": "G-78",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "دارِ ملک",
+    "wordPlain": "دار ملک",
+    "meaning": "سرزمین",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-79",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "داروغه",
+    "wordPlain": "داروغه",
+    "meaning": "پاسبان و نگهبان، شب گَرد",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-80",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "درهم",
+    "wordPlain": "درهم",
+    "meaning": "دِرَم، مسکوک نقره، که در گذشته، به عنوان پول رواج داشته و ارزش آن کسری از دینار بوده است؛ در متن درس، مطلق پول مورد. نظر است",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-81",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "دینار",
+    "wordPlain": "دینار",
+    "meaning": "واحد پول، سکّۀ طلا که در گذشته رواج داشته است. در متن درس، مطلق پول است؛ وزن و ارزش دینار در دوره‌ها و مناطق مختلف، متفاوت بوده است.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-82",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "ذوالجلال",
+    "wordPlain": "ذوالجلال",
+    "meaning": "خداوند، پروردگار، خداوند صاحب جلال و عظمت",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-83",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "زاهد",
+    "wordPlain": "زاهد",
+    "meaning": "پارسای گوشه نشین که میل به دنیا و تعلّقات آن ندارد.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-84",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "صنعت",
+    "wordPlain": "صنعت",
+    "meaning": "پیشه، کار، حرفه",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-85",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "صواب",
+    "wordPlain": "صواب",
+    "meaning": "درست، پسندیده، مصلحت",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-86",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "غَرامت",
+    "wordPlain": "غرامت",
+    "meaning": "تاوان، جبران خسارت مالی و غیر آن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-87",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "گرو",
+    "wordPlain": "گرو",
+    "meaning": "دارایی یا چیزی که برای مطمئن ساختن کسی در به انجام رساندن تعهّدی به او داده می‌شود؛ گرو بردن: مال کسی را به عنوان وثیقه گرفتن و نزد خود نگه داشتن؛ موفّق شدن در مسابقه و به دست آوردن گرو",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-88",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "محتسب",
+    "wordPlain": "محتسب",
+    "meaning": "مأمور حکومتی شهر که کار او نظارت بر اجرای احکام دین و رسیدگی به اجرای احکام شرعی بود.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-89",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "مدام",
+    "wordPlain": "مدام",
+    "meaning": "همیشه، پیوسته، مِی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-90",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "والی",
+    "wordPlain": "والی",
+    "meaning": "حاکم، فرمانروا",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-91",
+    "lessonNum": 2,
+    "lessonTitle": "مست و هُشیار",
+    "sectionLabel": "شعرخوانی: در مکتب حقایق",
+    "word": "وجه",
+    "wordPlain": "وجه",
+    "meaning": "ذات، وجود",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-92",
+    "lessonNum": 3,
+    "lessonTitle": "آزادی",
+    "sectionLabel": "گنج حکمت: خاکریز",
+    "word": "اجانب",
+    "wordPlain": "اجانب",
+    "meaning": "جِ اجنبی، بیگانگان",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L3-Q2",
+        "examDate": "شهریور ۱۴۰۳، شهریور ۹۸، خرداد ۹۸",
+        "lessonNum": 3
+      }
+    ]
+  },
+  {
+    "id": "G-93",
+    "lessonNum": 3,
+    "lessonTitle": "آزادی",
+    "sectionLabel": "گنج حکمت: خاکریز",
+    "word": "احداث شدن",
+    "wordPlain": "احداث شدن",
+    "meaning": "ساخته شدن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-94",
+    "lessonNum": 3,
+    "lessonTitle": "آزادی",
+    "sectionLabel": "گنج حکمت: خاکریز",
+    "word": "استقرار",
+    "wordPlain": "استقرار",
+    "meaning": "برپایی، برقرار و ثابت کردن کسی یا چیزی در جایی، مستقر شدن",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L3-Q2",
+        "examDate": "شهریور ۱۴۰۳، شهریور ۹۸، خرداد ۹۸",
+        "lessonNum": 3
+      }
+    ]
+  },
+  {
+    "id": "G-95",
+    "lessonNum": 3,
+    "lessonTitle": "آزادی",
+    "sectionLabel": "گنج حکمت: خاکریز",
+    "word": "بیت االحزان",
+    "wordPlain": "بیت االحزان",
+    "meaning": "خانۀ غم‌ها، جای بسیار غم انگیز، طبق روایات نام کلبه ای است که حضرت یعقوب در آن در غم فراقِ یوسف گریه می‌کرده. است",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-96",
+    "lessonNum": 3,
+    "lessonTitle": "آزادی",
+    "sectionLabel": "گنج حکمت: خاکریز",
+    "word": "بیت الحَزَن",
+    "wordPlain": "بیت الحزن",
+    "meaning": "خانۀ غم، ماتمکده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-97",
+    "lessonNum": 3,
+    "lessonTitle": "آزادی",
+    "sectionLabel": "گنج حکمت: خاکریز",
+    "word": "ثابت قدم",
+    "wordPlain": "ثابت قدم",
+    "meaning": "ثابت رأی و ثابت عزم، دارای ارادۀ قوی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-98",
+    "lessonNum": 3,
+    "lessonTitle": "آزادی",
+    "sectionLabel": "گنج حکمت: خاکریز",
+    "word": "سلسله جنبان",
+    "wordPlain": "سلسله جنبان",
+    "meaning": "محرّک، آن که دیگران را به کاری برمی. انگیزد",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-99",
+    "lessonNum": 3,
+    "lessonTitle": "آزادی",
+    "sectionLabel": "گنج حکمت: خاکریز",
+    "word": "طَرْف",
+    "wordPlain": "طرف",
+    "meaning": "کناره کنار",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-100",
+    "lessonNum": 3,
+    "lessonTitle": "آزادی",
+    "sectionLabel": "گنج حکمت: خاکریز",
+    "word": "مسلک",
+    "wordPlain": "مسلک",
+    "meaning": "روش، طریق",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L3-Q2",
+        "examDate": "شهریور ۱۴۰۳، شهریور ۹۸، خرداد ۹۸",
+        "lessonNum": 3
+      }
+    ]
+  },
+  {
+    "id": "G-101",
+    "lessonNum": 3,
+    "lessonTitle": "آزادی",
+    "sectionLabel": "گنج حکمت: خاکریز",
+    "word": "موافق",
+    "wordPlain": "موافق",
+    "meaning": "هم رای و همراه",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-102",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "روان خوانی",
+    "wordPlain": "روان خوانی",
+    "meaning": "جاسوسی که الاغ بود",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-103",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "آوند",
+    "wordPlain": "آوند",
+    "meaning": "آونگ، آویزان، آویخته",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-104",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "ارغند",
+    "wordPlain": "ارغند",
+    "meaning": "خشمگین و قهرآلود",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L5-Q3",
+        "examDate": "شهریور ۹۹، شهریور ۱۴۰۱",
+        "lessonNum": 5
+      }
+    ]
+  },
+  {
+    "id": "G-105",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "از هم گسستن",
+    "wordPlain": "از هم گسستن",
+    "meaning": "نابود کردن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-106",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "بگسل",
+    "wordPlain": "بگسل",
+    "meaning": "پاره کن، جداکن؛ نابود کن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-107",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "پس افکند",
+    "wordPlain": "پس افکند",
+    "meaning": "پس افکنده، میراث",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-108",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "زُل زدن",
+    "wordPlain": "زل زدن",
+    "meaning": "با چشمی ثابت و بی حرکت به چیزی نگاه کردن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-109",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "ستوران",
+    "wordPlain": "ستوران",
+    "meaning": "جِ ستور، حیوانات چارپا خاصّه اسب، استر و خر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-110",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "سریر",
+    "wordPlain": "سریر",
+    "meaning": "تخت پادشاهی، اورنگ",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-111",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "سعد",
+    "wordPlain": "سعد",
+    "meaning": "خوشبختی، متضادّ نحس، اختر سعد: سیّارۀ مشتری است که به «سعد اکبر» مشهور است.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-112",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "سفله",
+    "wordPlain": "سفله",
+    "meaning": "فرومایه، بدسرشت",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-113",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "سااّلّنه سااّلّنه",
+    "wordPlain": "ساالنه ساالنه",
+    "meaning": "آرام آرام، به آهستگی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-114",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "شرزه",
+    "wordPlain": "شرزه",
+    "meaning": "خشمگین، غضبناک",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-115",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "ضماد",
+    "wordPlain": "ضماد",
+    "meaning": "مرهم، دارو که به جراحت نهند؛ ضمادکردن: بستن چیزی بر زخم، مرهم نهادن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-116",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "عامل تخریب",
+    "wordPlain": "عامل تخریب",
+    "meaning": "شخصی نظامی که کارش نابود کردن هدف‌های نظامی به وسیلۀ انفجار و کار گذاشتن تله.‌های انفجاری است",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-117",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "عطا دادن",
+    "wordPlain": "عطا دادن",
+    "meaning": "بخشش، بخشیدن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-118",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "فسرده",
+    "wordPlain": "فسرده",
+    "meaning": "یخ زده، منجمد",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-119",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "کلوخ",
+    "wordPlain": "کلوخ",
+    "meaning": "پاره گِل خشک شده به صورت سنگ، پاره گل خشک شده به درشتی مُشت یا بزرگ تر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-120",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "کُلَه خود",
+    "wordPlain": "کله خود",
+    "meaning": "کلاه خود، کلاه فلزی که در جنگ بر سر می‌گذارند.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-121",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "گرزه",
+    "wordPlain": "گرزه",
+    "meaning": "ویژگی نوعی مار سمّی و خطرناک فارسی",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L5-Q2",
+        "examDate": "شهریور ۹۹، شهریور ۱۴۰۲",
+        "lessonNum": 5
+      }
+    ]
+  },
+  {
+    "id": "G-122",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "3 معجر",
+    "wordPlain": "3 معجر",
+    "meaning": "سرپوش، روسری",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-123",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "معطّل",
+    "wordPlain": "معطل",
+    "meaning": "بیکار، بلاتکلیف؛ معطّل کردن: تأخیر کردن، درنگ کردن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-124",
+    "lessonNum": 5,
+    "lessonTitle": "دماوندیه",
+    "sectionLabel": "درس پنجم: دماوندیه",
+    "word": "نحس",
+    "wordPlain": "نحس",
+    "meaning": "شوم، بدیُمن، بد اختر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-125",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "اشتیاق",
+    "wordPlain": "اشتیاق",
+    "meaning": "میل قلب است به دیدار محبوب؛ در متن درس، کشش روحِ انسان خداجو در راه شناخت پروردگار و ادراک حقیقت هستی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-126",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "ایدونک",
+    "wordPlain": "ایدونک",
+    "meaning": "ایدون که؛ ایدون: این چنین",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-127",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "بدحالان",
+    "wordPlain": "بدحالان",
+    "meaning": "کسانی که سیر و سلوک آنها به سوی حق، کُند است.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-128",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "برحسب",
+    "wordPlain": "برحسب",
+    "meaning": "مطابقِ، طبق",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-129",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "بی گاه شدن",
+    "wordPlain": "بی گاه شدن",
+    "meaning": "فرارسیدن هنگام غروب یا شب",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-130",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "پرده",
+    "wordPlain": "پرده",
+    "meaning": "در اصطلاح موسیقی یعنی آهنگ و نغمه‌های مرتّب، حجاب",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-131",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "تاب",
+    "wordPlain": "تاب",
+    "meaning": "فروغ، پرتو تریاق: پادزهر، ضد زهر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-132",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "حریف",
+    "wordPlain": "حریف",
+    "meaning": "دوست، همدم، همراه",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-133",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "خوش حالان",
+    "wordPlain": "خوش حالان",
+    "meaning": "رهروان راه حق که از سیر به سوی حق شادمان. اند",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-134",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "دستور",
+    "wordPlain": "دستور",
+    "meaning": "اجازه، وزیر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-135",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "دمساز",
+    "wordPlain": "دمساز",
+    "meaning": "مونس، همراز، درد آشنا",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-136",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "سور",
+    "wordPlain": "سور",
+    "meaning": "جشن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-137",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "شرحه شرحه",
+    "wordPlain": "شرحه شرحه",
+    "meaning": "پاره پاره؛ شرحه: پارۀ گوشتی که از درازا بریده باشند.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-138",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "شیون",
+    "wordPlain": "شیون",
+    "meaning": "ناله و ماتم، زاری و فریاد که در مصیبت و محنت برآرند.",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L7-Q1",
+        "examDate": "خرداد ۱۴۰۳",
+        "lessonNum": 7
+      }
+    ]
+  },
+  {
+    "id": "G-139",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "ظن",
+    "wordPlain": "ظن",
+    "meaning": "گمان، پندار",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-140",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "مستغرق",
+    "wordPlain": "مستغرق",
+    "meaning": "مجذوب، شیفته؛ مستغرق گشتن: حیران و شیفته شدن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-141",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "مستمع",
+    "wordPlain": "مستمع",
+    "meaning": "شنونده، گوش دارنده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-142",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "مستور",
+    "wordPlain": "مستور",
+    "meaning": "پوشیده، پنهان",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-143",
+    "lessonNum": 6,
+    "lessonTitle": "نی‌نامه",
+    "sectionLabel": "گنج حکمت: آفتابِ جمال حق",
+    "word": "نفیر",
+    "wordPlain": "نفیر",
+    "meaning": "فریاد و زاری به صدای بلند",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-144",
+    "lessonNum": 7,
+    "lessonTitle": "در حقیقت عشق",
+    "sectionLabel": "شعرخوانی: صبحِ ستاره باران",
+    "word": "بزم",
+    "wordPlain": "بزم",
+    "meaning": "محفل، ضیافت",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-145",
+    "lessonNum": 7,
+    "lessonTitle": "در حقیقت عشق",
+    "sectionLabel": "شعرخوانی: صبحِ ستاره باران",
+    "word": "بی خودی",
+    "wordPlain": "بی خودی",
+    "meaning": "بی هوشی، حالت از خود رَستگی و به معشوق پیوستن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-146",
+    "lessonNum": 7,
+    "lessonTitle": "در حقیقت عشق",
+    "sectionLabel": "شعرخوانی: صبحِ ستاره باران",
+    "word": "جسمانی",
+    "wordPlain": "جسمانی",
+    "meaning": "منسوب به جسم، مقابل روحانی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-147",
+    "lessonNum": 7,
+    "lessonTitle": "در حقیقت عشق",
+    "sectionLabel": "شعرخوانی: صبحِ ستاره باران",
+    "word": "جمال",
+    "wordPlain": "جمال",
+    "meaning": "زیبایی، زیبایی ازلی خداوند",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-148",
+    "lessonNum": 7,
+    "lessonTitle": "در حقیقت عشق",
+    "sectionLabel": "شعرخوانی: صبحِ ستاره باران",
+    "word": "حُسن",
+    "wordPlain": "حسن",
+    "meaning": "نیکویی، زیبایی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-149",
+    "lessonNum": 7,
+    "lessonTitle": "در حقیقت عشق",
+    "sectionLabel": "شعرخوانی: صبحِ ستاره باران",
+    "word": "روحانی",
+    "wordPlain": "روحانی",
+    "meaning": "منسوب به روح، معنوی، ملکوتی، آنچه از مقولۀ روح و جان باشد.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-150",
+    "lessonNum": 7,
+    "lessonTitle": "در حقیقت عشق",
+    "sectionLabel": "شعرخوانی: صبحِ ستاره باران",
+    "word": "سامان",
+    "wordPlain": "سامان",
+    "meaning": "درخور، میسّر، امکان",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-151",
+    "lessonNum": 7,
+    "lessonTitle": "در حقیقت عشق",
+    "sectionLabel": "شعرخوانی: صبحِ ستاره باران",
+    "word": "سودا",
+    "wordPlain": "سودا",
+    "meaning": "خیال، دیوانگی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-152",
+    "lessonNum": 7,
+    "lessonTitle": "در حقیقت عشق",
+    "sectionLabel": "شعرخوانی: صبحِ ستاره باران",
+    "word": "شیدایی",
+    "wordPlain": "شیدایی",
+    "meaning": "دیوانگی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-153",
+    "lessonNum": 7,
+    "lessonTitle": "در حقیقت عشق",
+    "sectionLabel": "شعرخوانی: صبحِ ستاره باران",
+    "word": "فرض",
+    "wordPlain": "فرض",
+    "meaning": "لازم، ضروری، آنچه خداوند بر بندگانش واجب کرده است.",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L7-Q3",
+        "examDate": "شهریور ۱۴۰۰",
+        "lessonNum": 7
+      }
+    ]
+  },
+  {
+    "id": "G-154",
+    "lessonNum": 7,
+    "lessonTitle": "در حقیقت عشق",
+    "sectionLabel": "شعرخوانی: صبحِ ستاره باران",
+    "word": "کمال",
+    "wordPlain": "کمال",
+    "meaning": "کامل بودن، کامل ترین و بهترین صورت و حالت هر چیز، سرآمد بودن در داشتن صفت‌های خوب",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-155",
+    "lessonNum": 7,
+    "lessonTitle": "در حقیقت عشق",
+    "sectionLabel": "شعرخوانی: صبحِ ستاره باران",
+    "word": "محب",
+    "wordPlain": "محب",
+    "meaning": "دوستدار، یار، عاشق",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-156",
+    "lessonNum": 7,
+    "lessonTitle": "در حقیقت عشق",
+    "sectionLabel": "شعرخوانی: صبحِ ستاره باران",
+    "word": "مَمات",
+    "wordPlain": "ممات",
+    "meaning": "مرگ، مُردن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-157",
+    "lessonNum": 7,
+    "lessonTitle": "در حقیقت عشق",
+    "sectionLabel": "شعرخوانی: صبحِ ستاره باران",
+    "word": "نغمه",
+    "wordPlain": "نغمه",
+    "meaning": "نوا، ترانه، سرود",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-158",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "اتراق",
+    "wordPlain": "اتراق",
+    "meaning": "توقّف چند روزه در سفر به جایی، موقّتاً در جایی اقامت گزیدن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-159",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "استبعاد",
+    "wordPlain": "استبعاد",
+    "meaning": "دوردانستن، بعید شمردن چیزی؛ استبعاد داشتن: بعید و دوربودن از تحقّق و وقوع امری",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-160",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "بازبسته",
+    "wordPlain": "بازبسته",
+    "meaning": "وابسته، پیوسته و مرتبط",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-161",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "پانوراما",
+    "wordPlain": "پانوراما",
+    "meaning": "پردۀ نقّاشی که در ساختمانی که سقف مدوّر دارد، به دیوار سقف بچسبانند؛ چنان که هر کس در آنجا بایستد، گمان کند که افق را در اطراف خود می‌بیند.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-162",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "تداعی",
+    "wordPlain": "تداعی",
+    "meaning": "یادآوری، تداعی شدن: به خاطر آوردن چیزی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-163",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "جرّاره",
+    "wordPlain": "جراره",
+    "meaning": "ویژگی نوعی عقرب زرد بسیار سمّی که دُمش روی زمین کشیده می‌شود.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-164",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "چریغ آفتاب",
+    "wordPlain": "چریغ آفتاب",
+    "meaning": "طلوع آفتاب، صبح زود",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-165",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "چشمگیر",
+    "wordPlain": "چشمگیر",
+    "meaning": "شایان توجّه، باارزش و مهم",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-166",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "حواله",
+    "wordPlain": "حواله",
+    "meaning": "نوشته ای که به موجب آن دریافت کننده ملزم به پرداخت پول یا مال به شخص دیگری است.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-167",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "رواق",
+    "wordPlain": "رواق",
+    "meaning": "بنایی با سقف گنبدی یا به شکل هرم، ایوان، پیشگاه خانه",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-168",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "سر پَر زدن",
+    "wordPlain": "سر پر زدن",
+    "meaning": "توقّف کوتاه؛ هرگاه مرغی از اوج، یک لحظه بر زمین نشیند و دوباره برخیزد، این توقّف کوتاه را «سر پََر زدن» می‌گویند.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-169",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "سوء هاضمه",
+    "wordPlain": "سوء هاضمه",
+    "meaning": "بدگواری، دیرهضمی، هرگونه اشکال یا اختلال در هضم غذا که معمولاً با سوزش سرِدل یا نفخ همراه است.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-170",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "صباح",
+    "wordPlain": "صباح",
+    "meaning": "بامداد، سپیده دم، پگاه",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-171",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "طاق",
+    "wordPlain": "طاق",
+    "meaning": "سقف خمیده و محدّب، سقف قوسی شکل که با آجر بر روی اطاق یا جایی دیگر سازند؛ طاق ضربی: فارسی طاق احداث شده بین دهانۀ دو تیرآهن که آن را با آجر و ملاط گچ می‌سازند.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-172",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "طَبَق",
+    "wordPlain": "طبق",
+    "meaning": "سینی گرد بزرگ و معمولاً چوبی، مخصوص نگه داری یا حمل اشیا که بیشتر آن را بر سر می‌گذارند.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-173",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "طیلسان",
+    "wordPlain": "طیلسان",
+    "meaning": "نوعی ردا",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L8-Q3",
+        "examDate": "خرداد ۹۸",
+        "lessonNum": 8
+      }
+    ]
+  },
+  {
+    "id": "G-174",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "غایت",
+    "wordPlain": "غایت",
+    "meaning": "القصوی حدّ نهایی چیزی کمالِ مطلوب",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L7-Q5",
+        "examDate": "دی ۹۹",
+        "lessonNum": 7
+      }
+    ]
+  },
+  {
+    "id": "G-175",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "فرخنده پی",
+    "wordPlain": "فرخنده پی",
+    "meaning": "خوش قدم، نیک پی، خوش یمن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-176",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "فرسخ",
+    "wordPlain": "فرسخ",
+    "meaning": "فرسنگ، واحد اندازه گیری مسافت تقریباً معادل شش کیلومتر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-177",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "کازیه",
+    "wordPlain": "کازیه",
+    "meaning": "جاکاغذی، جعبۀ چوبی یا فلزی روباز که برای قرار دادن کاغذ، پرونده یا نامه‌ها روی میز قرار می‌دهند.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-178",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "کِی",
+    "wordPlain": "کی",
+    "meaning": "پادشاه، هر یک از پادشاهان سلسلۀ کیان",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-179",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "کیانی",
+    "wordPlain": "کیانی",
+    "meaning": "منسوب به کیان؛ کیان: کی‌ها، هر یک از پادشاهان داستانی ایران از کی قباد تا دارا",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-180",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "مار غاشیه",
+    "wordPlain": "مار غاشیه",
+    "meaning": "ماری بسیار خطرناک در دوزخ؛ غاشیه: سوره ای از قرآن، یکی از نام‌های قیامت",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-181",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "مَرکب",
+    "wordPlain": "مرکب",
+    "meaning": "اسب، آنچه بر آن سوار شوند.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-182",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "مستعجل",
+    "wordPlain": "مستعجل",
+    "meaning": "زودگذر، شتابنده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-183",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "مغان",
+    "wordPlain": "مغان",
+    "meaning": "موبدانِ زرتشتی؛ در ادبیات عرفانی، عارف کامل و مرشد را گویند.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-184",
+    "lessonNum": 8,
+    "lessonTitle": "از پاریز تا پاریس",
+    "sectionLabel": "گنج حکمت: سه مَرکب زندگی",
+    "word": "نَمَط",
+    "wordPlain": "نمط",
+    "meaning": "بساط شطرنج",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-185",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "روان خوانی",
+    "wordPlain": "روان خوانی",
+    "meaning": "بوی جوی مولیان",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-186",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "آستانه",
+    "wordPlain": "آستانه",
+    "meaning": "آستان، آغاز",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-187",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "ابدیت",
+    "wordPlain": "ابدیت",
+    "meaning": "جاودانگی، پایندگی، بی کرانگی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-188",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "ارادت",
+    "wordPlain": "ارادت",
+    "meaning": "میل و خواست، اخلاص، علاقه و محبّت همراه با احترام فارسی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-189",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "3 استشمام کردن",
+    "wordPlain": "3 استشمام کردن",
+    "meaning": "بوییدن، بوی چیزی را احساس کردن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-190",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "اسرا",
+    "wordPlain": "اسرا",
+    "meaning": "در شب سِیرکردن، هفدهمین سورۀ قرآن کریم",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-191",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "اندوه گسار",
+    "wordPlain": "اندوه گسار",
+    "meaning": "غم گسار، غمخوار",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-192",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "انگاره",
+    "wordPlain": "انگاره",
+    "meaning": "طرح، نقشه",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-193",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "اهورایی",
+    "wordPlain": "اهورایی",
+    "meaning": "ایزدی، خدایی، منسوب به اهورا",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-194",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "ایل",
+    "wordPlain": "ایل",
+    "meaning": "گروهی از مردم هم نژاد که فرهنگ و اقتصاد مشترک دارند و معمولاً به صورت چادرنشینی زندگی می‌کنند؛ ایل و تبار: خانواده و نژاد و اجداد",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-195",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "بطالت",
+    "wordPlain": "بطالت",
+    "meaning": "بیکاری، بیهودگی کاهلی",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L9-Q1",
+        "examDate": "خرداد ۱۴۰۴",
+        "lessonNum": 9
+      }
+    ]
+  },
+  {
+    "id": "G-196",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "بَن",
+    "wordPlain": "بن",
+    "meaning": "درختی خودرو و وحشی که در برخی نقاط کوهستانی ایران می‌روید، پستۀ وحشی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-197",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "پرنیان",
+    "wordPlain": "پرنیان",
+    "meaning": "پارچۀ ابریشمی دارای نقش و نگار، نوعی حریر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-198",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "تعبیر",
+    "wordPlain": "تعبیر",
+    "meaning": "بیان کردن، شرح دادن، بازگویی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-199",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "تفرّجگاه",
+    "wordPlain": "تفرجگاه",
+    "meaning": "گردشگاه، جای تفرّج، تماشاگاه",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L9-Q5",
+        "examDate": "شهریور ۹۹",
+        "lessonNum": 9
+      }
+    ]
+  },
+  {
+    "id": "G-200",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "تلقّی",
+    "wordPlain": "تلقی",
+    "meaning": "دریافت، نگرش، تعبیر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-201",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "تموز",
+    "wordPlain": "تموز",
+    "meaning": "ماه دهم از سال رومیان، تقریباً مطابق با تیرماه سال شمسی؛ ماهِ گرما",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L9-Q6",
+        "examDate": "شهریور ۹۸",
+        "lessonNum": 9
+      }
+    ]
+  },
+  {
+    "id": "G-202",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "حکمت",
+    "wordPlain": "حکمت",
+    "meaning": "فلسفه، به ویژه فلسفۀ اسلامی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-203",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "دالویز",
+    "wordPlain": "دالویز",
+    "meaning": "پسندیده، خوب، زیبا",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-204",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "سَموم",
+    "wordPlain": "سموم",
+    "meaning": "باد بسیار گرم و زیان رساننده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-205",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "شبدر",
+    "wordPlain": "شبدر",
+    "meaning": "گیاهی علفی و یک ساله؛ شبدرِ دوچین: شبدری که قابلیت آن را دارد، دو بار پس از روییدن چیده شود.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-206",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "شیهه",
+    "wordPlain": "شیهه",
+    "meaning": "صدا و آواز اسب",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-207",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "طفیلی",
+    "wordPlain": "طفیلی",
+    "meaning": "منسوب به طفیل، وابسته، آن که وجودش یا حضورش در جایی، وابسته به وجود کس یا چیز دیگری است؛ میهمان ناخوانده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-208",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "عدلیّه",
+    "wordPlain": "عدلیه",
+    "meaning": "دادگستری",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-209",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "غرفه",
+    "wordPlain": "غرفه",
+    "meaning": "بالاخانه، هر یک از اتاق‌های کوچکی که در بالای اطراف سالن یا یک محوّطه می‌سازند که مشرف بر محوّطه است.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-210",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "فقه",
+    "wordPlain": "فقه",
+    "meaning": "علم احکام شرعیه، علمی است که از فروع عملی احکام شرع بحث می‌کند. مبنای این علم بر استنباط احکام است از کتاب و سنّت و به سبب همین استنباط، محلّ اجتهاد است.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-211",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "قاش",
+    "wordPlain": "قاش",
+    "meaning": "قاچ، قسمت برآمدۀ جلوی زین؛ کوهۀ زین",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L9-Q2",
+        "examDate": "دی ۱۴۰۳",
+        "lessonNum": 9
+      }
+    ]
+  },
+  {
+    "id": "G-212",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "قدس",
+    "wordPlain": "قدس",
+    "meaning": "پاکی، صفا، قداست",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-213",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "قندیل",
+    "wordPlain": "قندیل",
+    "meaning": "چراغ یا چهل چراغی که می‌آویزند.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-214",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "کمانه",
+    "wordPlain": "کمانه",
+    "meaning": "نام کوهی در منطقه ونک از توابع شهرستان سمیرم استان اصفهان",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-215",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "کَهَر",
+    "wordPlain": "کهر",
+    "meaning": "اسب یا استری که به رنگ سرخ تیره است.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-216",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "کُرَند",
+    "wordPlain": "کرند",
+    "meaning": "اسبی که رنگ آن میان زرد و بور باشد.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-217",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "گرمسیر",
+    "wordPlain": "گرمسیر",
+    "meaning": "منطقه ای که تابستان‌های بسیار گرم و زمستان‌های معتدل دارد؛ مقابل سردسیر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-218",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "ماوراءالطّبیعه",
+    "wordPlain": "ماوراءالطبیعه",
+    "meaning": "آنچه فراتر از عالم طبیعت و ماده باشد؛ مانند خداوند، روح و مانند آنها",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-219",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "مباهات",
+    "wordPlain": "مباهات",
+    "meaning": "افتخار، سرافرازی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-220",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "مَدرس",
+    "wordPlain": "مدرس",
+    "meaning": "محلّی که در آن تدریس کنند؛ موضع درس گفتن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-221",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "مشایعت",
+    "wordPlain": "مشایعت",
+    "meaning": "همراهی کردن، بدرقه کردن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-222",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "معلّق",
+    "wordPlain": "معلق",
+    "meaning": "آویزان، آویخته شده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-223",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "نشئه",
+    "wordPlain": "نشئه",
+    "meaning": "حالت سرخوشی، کیفوری، سرمستی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-224",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "نظاره",
+    "wordPlain": "نظاره",
+    "meaning": "تماشا کردن، نگاه، نگریستن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-225",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "درس نهم: کویر",
+    "word": "یغما",
+    "wordPlain": "یغما",
+    "meaning": "غارت، تاراج؛ به یغمارفتن: غارت شدن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-226",
+    "lessonNum": 10,
+    "lessonTitle": "خاموشی دریا",
+    "sectionLabel": "گنج حکمت: تیرانا!",
+    "word": "برزخ",
+    "wordPlain": "برزخ",
+    "meaning": "حدّ فاصل میان دوچیز، زمان بین مرگ تا رفتن به بهشت یا دوزخ، فاصلۀ بین دنیا و آخرت",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-227",
+    "lessonNum": 10,
+    "lessonTitle": "خاموشی دریا",
+    "sectionLabel": "گنج حکمت: تیرانا!",
+    "word": "چشمداشت",
+    "wordPlain": "چشمداشت",
+    "meaning": "انتظار و توقّع امری از چیزی یا کسی؛ چشم داشتن: منتظر دریافت پاداش یا مزد بودن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-228",
+    "lessonNum": 10,
+    "lessonTitle": "خاموشی دریا",
+    "sectionLabel": "گنج حکمت: تیرانا!",
+    "word": "داعیه",
+    "wordPlain": "داعیه",
+    "meaning": "ادّعا",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-229",
+    "lessonNum": 10,
+    "lessonTitle": "خاموشی دریا",
+    "sectionLabel": "گنج حکمت: تیرانا!",
+    "word": "زخمه",
+    "wordPlain": "زخمه",
+    "meaning": "ضربه، ضربه زدن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-230",
+    "lessonNum": 10,
+    "lessonTitle": "خاموشی دریا",
+    "sectionLabel": "گنج حکمت: تیرانا!",
+    "word": "گشاده دستی",
+    "wordPlain": "گشاده دستی",
+    "meaning": "بخشندگی، سخاوت",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-231",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "بی حفاظ",
+    "wordPlain": "بی حفاظ",
+    "meaning": "بدون حصار و نرده؛ آنچه اطراف آن را حصار نگرفته باشد.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-232",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "تشر",
+    "wordPlain": "تشر",
+    "meaning": "سخنی که همراه با خشم، خشونت و اعتراض است و معمولاً به قصد ترساندن و تهدیدکردن کسی گفته می‌شود.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-233",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "پگاه",
+    "wordPlain": "پگاه",
+    "meaning": "صبحِ زود، هنگام سحر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-234",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "تعلّل",
+    "wordPlain": "تعلل",
+    "meaning": "عذر و دلیل آوردن، به تعویق انداختن چیزی یا انجام کاری، درنگ، اهمال کردن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-235",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "جناق",
+    "wordPlain": "جناق",
+    "meaning": "جناغ، استخوان پهن و دراز در جلو قفسه سینه",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-236",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "حزین",
+    "wordPlain": "حزین",
+    "meaning": "غم انگیز",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-237",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "حمایل",
+    "wordPlain": "حمایل",
+    "meaning": "نگه دارنده، محافظ؛ حمایل کردن: محافظ قراردادن چیزی برای چیز دیگر",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L11-Q1",
+        "examDate": "شهریور ۱۴۰۱",
+        "lessonNum": 11
+      }
+    ]
+  },
+  {
+    "id": "G-238",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "حیثیت",
+    "wordPlain": "حیثیت",
+    "meaning": "آبرو؛ ارزش و اعتبار اجتماعی که باعث سربلندی و خوش نامی شخص می‌شود.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-239",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "خشاب",
+    "wordPlain": "خشاب",
+    "meaning": "جعبۀ فلزیِ مخزن گلوله که به اسلحه وصل می‌شود و گلوله‌ها پی در پی از آن وارد لولۀ سلاح می‌شود.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-240",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "دنج",
+    "wordPlain": "دنج",
+    "meaning": "ویژگی جای خلوت و آرام و بدون رفت وآمد",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-241",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "دیباچه",
+    "wordPlain": "دیباچه",
+    "meaning": "آغاز و مقدّمۀ هر نوشته",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-242",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "روضه",
+    "wordPlain": "روضه",
+    "meaning": "آنچه در مراسم سوگواری اهل بیت پیغمبر و به ویژه در مراسم سوگواری امام حسین خوانده می‌شود؛ ذکر مصیبت و نوحه سرایی فارسی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-243",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "شامّه",
+    "wordPlain": "شامه",
+    "meaning": "حسّ بویایی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-244",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "شَبَح",
+    "wordPlain": "شبح",
+    "meaning": "آنچه به صورت سیاهی به نظر می‌آید، سایۀ موهوم از کسی یا چیزی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-245",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "شرف",
+    "wordPlain": "شرف",
+    "meaning": "بزرگواری، حرمت و اعتباری که از رعایت کردن ارزش‌های اخلاقی به وجود می‌آید.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-246",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "طفره رفتن",
+    "wordPlain": "طفره رفتن",
+    "meaning": "خودداری کردن از انجام کاری از روی قصد و با بهانه آوردن، به ویژه خودداری کردن از پاسخ صریح دادن به سؤالی یا کشاندن موضوع به موضوعات دیگر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-247",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "کلافه",
+    "wordPlain": "کلافه",
+    "meaning": "بی تاب و ناراحت به علّت قرارگرفتن در وضع آزاردهنده؛ کلافه کردن: بی طاقت و ناراحت کردن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-248",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "گُردان",
+    "wordPlain": "گردان",
+    "meaning": "واحد نظامی که معمولاً شامل سه گروهان است.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-249",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "متقاعد",
+    "wordPlain": "متقاعد",
+    "meaning": "مُجاب شده، مجاب، قانع شده؛ متقاعدکردن: مجاب کردن، وادار به قبول امری کردن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-250",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "مجسّم",
+    "wordPlain": "مجسم",
+    "meaning": "به صورت جسم درآمده، تجسّم یافته",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-251",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "محضر",
+    "wordPlain": "محضر",
+    "meaning": "دفترخانه، دادگاه",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-252",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "مُسلِم",
+    "wordPlain": "مسلم",
+    "meaning": "پیرو دین اسلام",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-253",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "مُصِر",
+    "wordPlain": "مصر",
+    "meaning": "اصرارکننده، پافشاری کننده",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L11-Q2",
+        "examDate": "دی ۱۴۰۰",
+        "lessonNum": 11
+      }
+    ]
+  },
+  {
+    "id": "G-254",
+    "lessonNum": 11,
+    "lessonTitle": "فصل شکوفایی",
+    "sectionLabel": "شعرخوانی: شکوه چشمان تو",
+    "word": "مَعبَر",
+    "wordPlain": "معبر",
+    "meaning": "محل عبور، گذرگاه",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L11-Q3",
+        "examDate": "خرداد ۹۸",
+        "lessonNum": 11
+      }
+    ]
+  },
+  {
+    "id": "G-255",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "آزرم",
+    "wordPlain": "آزرم",
+    "meaning": "شرم، حیا",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-256",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "ارتفاع",
+    "wordPlain": "ارتفاع",
+    "meaning": "محصول زمین‌های زراعتی؛ ارتفاعِ ولایت: عایدات و درآمدهای مملکت",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-257",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "اندیشه",
+    "wordPlain": "اندیشه",
+    "meaning": "اندوه، ترس، اضطراب، فکر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-258",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "ایمِن",
+    "wordPlain": "ایمن",
+    "meaning": "در امن، دل آسوده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-259",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "بریان",
+    "wordPlain": "بریان",
+    "meaning": "در لغت کباب شده و پخته شده بر آتش، فارسی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-260",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "3",
+    "wordPlain": "3",
+    "meaning": "مجازاً ناراحت و مضطرب؛ بریان شدن غمگین و ناراحت شدن، در سوز و گداز بودن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-261",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "پُرمایه",
+    "wordPlain": "پرمایه",
+    "meaning": "گران مایه، پرشکوه",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-262",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "تازی",
+    "wordPlain": "تازی",
+    "meaning": "اسبی از نژاد عربی با گردن کشیده و پاهای باریک",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-263",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "تپش",
+    "wordPlain": "تپش",
+    "meaning": "اضطراب ناشی از گرمی و حرارت، گرمی و حرارت",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-264",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "تطاول",
+    "wordPlain": "تطاول",
+    "meaning": "ستم و تعدّی، به زور به چیزی دست پیدا کردن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-265",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "تعصّب",
+    "wordPlain": "تعصب",
+    "meaning": "طرفداری یا دشمنیِ بیش از حد نسبت به شخص، گروه یا امری؛ به تعصّب: به حمایت و جانب داری",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-266",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "حَشَم",
+    "wordPlain": "حشم",
+    "meaning": "خدمتکاران، خویشان و زیردستانِ فرمانروا",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-267",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "حلقه به گوش",
+    "wordPlain": "حلقه به گوش",
+    "meaning": "کنایه از فرمانبردار و مطیع",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-268",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "خَستن",
+    "wordPlain": "خستن",
+    "meaning": "زخمی کردن، مجروح کردن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-269",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "خُود",
+    "wordPlain": "خود",
+    "meaning": "کلاه خود",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-270",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "خیره سر",
+    "wordPlain": "خیره سر",
+    "meaning": "گستاخ و بی شرم، لجوج",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-271",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "دستور",
+    "wordPlain": "دستور",
+    "meaning": "وزیر، مشاور",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-272",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "زوال",
+    "wordPlain": "زوال",
+    "meaning": "نابودی، از بین رفتن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-273",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "سبو",
+    "wordPlain": "سبو",
+    "meaning": "کوزه، ظرف معمولاً دسته دار از سفال یا جنس دیگر برای حمل یا نگه داشتن مایعات",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-274",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "سپردن",
+    "wordPlain": "سپردن",
+    "meaning": "طی کردن، پیمودن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-275",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "سمن",
+    "wordPlain": "سمن",
+    "meaning": "نوعی درخت گل، یاسمن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-276",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "شبیخون",
+    "wordPlain": "شبیخون",
+    "meaning": "حملۀ ناگهانی دشمن در شب",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-277",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "طرح افکندن",
+    "wordPlain": "طرح افکندن",
+    "meaning": "کنایه از بنانهادن؛ طرح ظلم افکندن: سبب پیدایش و گسترش ظلم شدن، بنیان ظلم نهادن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-278",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "عَجَم",
+    "wordPlain": "عجم",
+    "meaning": "سرزمینی که ساکنان آن غیرعرب، به ویژه ایرانی باشند؛ ایران؛ ملوک عجم: پادشاهان ایران",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-279",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "عفاف",
+    "wordPlain": "عفاف",
+    "meaning": "رعایت اصول اخلاقی، پرهیز کاری، پارسایی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-280",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "غربت",
+    "wordPlain": "غربت",
+    "meaning": "غریبی، دوری از خانمان",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-281",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "فرهیختگی",
+    "wordPlain": "فرهیختگی",
+    "meaning": "فرهیخته بودن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-282",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "فرهیخته",
+    "wordPlain": "فرهیخته",
+    "meaning": "برخوردار از سطح والایی از دانش، معرفت یا فرهنگ",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-283",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "فریادرس",
+    "wordPlain": "فریادرس",
+    "meaning": "یاور، دستگیر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-284",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "کُربت",
+    "wordPlain": "کربت",
+    "meaning": "غم، اندوه؛ کُربت جور: اندوه حاصل از ظلم و ستم",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-285",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "مقرّرشدن",
+    "wordPlain": "مقررشدن",
+    "meaning": "قرارگرفتن، ثبات و دوام یافتن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-286",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "مکاید",
+    "wordPlain": "مکاید",
+    "meaning": "جِ مکیده یا مکیدت؛ کیدها، مکرها، حیله‌ها",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-287",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "مَلِک",
+    "wordPlain": "ملک",
+    "meaning": "پادشاه، سلطان",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-288",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "موبد",
+    "wordPlain": "موبد",
+    "meaning": "روحانی زرتشتی، مجازاً مشاور",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-289",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "نقصان",
+    "wordPlain": "نقصان",
+    "meaning": "کاهش یافتن؛ نقصان پذیرفتن: کم شدن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-290",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "نماز بردن",
+    "wordPlain": "نماز بردن",
+    "meaning": "تعظیم کردن، عمل سر فرودآوردن در مقابل کسی برای تعظیم",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-291",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "نواختن",
+    "wordPlain": "نواختن",
+    "meaning": "کسی را با گفتن سخنان محبّت آمیز یا بخشیدنِ چیزی مورد محبّت قراردادن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-292",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "نیک پی",
+    "wordPlain": "نیک پی",
+    "meaning": "خوش قدم",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-293",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "نیکی دهش",
+    "wordPlain": "نیکی دهش",
+    "meaning": "نیکی کننده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-294",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "ولایت",
+    "wordPlain": "ولایت",
+    "meaning": "کشور، سرزمین",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-295",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "هشیوار",
+    "wordPlain": "هشیوار",
+    "meaning": "هوشیار، هوشیارانه، آگاهانه",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-296",
+    "lessonNum": 12,
+    "lessonTitle": "گذر سیاوش از آتش",
+    "sectionLabel": "گنج حکمت: به جوانمردی کوش",
+    "word": "هیون",
+    "wordPlain": "هیون",
+    "meaning": "شتر، به ویژه شتر قوی هیکل و درشت اندام",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-297",
+    "lessonNum": 13,
+    "lessonTitle": "خوان هشتم",
+    "sectionLabel": "شعرخوانی: ای میهن!",
+    "word": "تنیده",
+    "wordPlain": "تنیده",
+    "meaning": "درهم بافته",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-298",
+    "lessonNum": 13,
+    "lessonTitle": "خوان هشتم",
+    "sectionLabel": "شعرخوانی: ای میهن!",
+    "word": "رَجَز",
+    "wordPlain": "رجز",
+    "meaning": "شعری که در میدان جنگ برای مفاخره می‌خوانند.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-299",
+    "lessonNum": 13,
+    "lessonTitle": "خوان هشتم",
+    "sectionLabel": "شعرخوانی: ای میهن!",
+    "word": "سورت",
+    "wordPlain": "سورت",
+    "meaning": "تندی و تیزی، حدّت و شدّت",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-300",
+    "lessonNum": 13,
+    "lessonTitle": "خوان هشتم",
+    "sectionLabel": "شعرخوانی: ای میهن!",
+    "word": "ضجّه",
+    "wordPlain": "ضجه",
+    "meaning": "ناله و فریاد با صدای بلند، شیون",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L13-Q4",
+        "examDate": "دی ۱۴۰۰",
+        "lessonNum": 13
+      }
+    ]
+  },
+  {
+    "id": "G-301",
+    "lessonNum": 13,
+    "lessonTitle": "خوان هشتم",
+    "sectionLabel": "شعرخوانی: ای میهن!",
+    "word": "طاق",
+    "wordPlain": "طاق",
+    "meaning": "فرد، یکتا، بی همتا",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-302",
+    "lessonNum": 13,
+    "lessonTitle": "خوان هشتم",
+    "sectionLabel": "شعرخوانی: ای میهن!",
+    "word": "عماد",
+    "wordPlain": "عماد",
+    "meaning": "تکیه گاه، نگاه دارنده؛ آنچه بتوان بر آن (او) تکیه کرد.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-303",
+    "lessonNum": 13,
+    "lessonTitle": "خوان هشتم",
+    "sectionLabel": "شعرخوانی: ای میهن!",
+    "word": "عیار",
+    "wordPlain": "عیار",
+    "meaning": "ابزار و مبنای سنجش، معیار",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-304",
+    "lessonNum": 13,
+    "lessonTitle": "خوان هشتم",
+    "sectionLabel": "شعرخوانی: ای میهن!",
+    "word": "کاری",
+    "wordPlain": "کاری",
+    "meaning": "مؤثّر، کشنده؛ زخم کاری: ضربۀ مؤثّر یا زخمی که موجب مرگ می‌شود.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-305",
+    "lessonNum": 13,
+    "lessonTitle": "خوان هشتم",
+    "sectionLabel": "شعرخوانی: ای میهن!",
+    "word": "مرادف",
+    "wordPlain": "مرادف",
+    "meaning": "مترادف، هم ردیف",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-306",
+    "lessonNum": 13,
+    "lessonTitle": "خوان هشتم",
+    "sectionLabel": "شعرخوانی: ای میهن!",
+    "word": "مرتعش",
+    "wordPlain": "مرتعش",
+    "meaning": "دارای ارتعاش، لرزنده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-307",
+    "lessonNum": 13,
+    "lessonTitle": "خوان هشتم",
+    "sectionLabel": "شعرخوانی: ای میهن!",
+    "word": "مَنتشا",
+    "wordPlain": "منتشا",
+    "meaning": "نوعی عصا که از چوب گره دار ساخته می‌شود و معمولاً درویشان و قلندران به دست می‌گیرند؛ برگرفته از نام («منتشا») شهری در آسیای صغیر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-308",
+    "lessonNum": 13,
+    "lessonTitle": "خوان هشتم",
+    "sectionLabel": "شعرخوانی: ای میهن!",
+    "word": "ناورد",
+    "wordPlain": "ناورد",
+    "meaning": "نبرد",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L13-Q3",
+        "examDate": "شهریور ۱۴۰۰",
+        "lessonNum": 13
+      }
+    ]
+  },
+  {
+    "id": "G-309",
+    "lessonNum": 13,
+    "lessonTitle": "خوان هشتم",
+    "sectionLabel": "شعرخوانی: ای میهن!",
+    "word": "هریوه",
+    "wordPlain": "هریوه",
+    "meaning": "هروی، منسوب به هرات (شهری در افغانستان)",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-310",
+    "lessonNum": 13,
+    "lessonTitle": "خوان هشتم",
+    "sectionLabel": "شعرخوانی: ای میهن!",
+    "word": "هول",
+    "wordPlain": "هول",
+    "meaning": "وحشت انگیز، ترسناک",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L13-Q2",
+        "examDate": "شهریور ۱۴۰۲",
+        "lessonNum": 13
+      }
+    ]
+  },
+  {
+    "id": "G-311",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "استغنا",
+    "wordPlain": "استغنا",
+    "meaning": "بی نیازی؛ در اصطلاح، بی نیازیِ سالک از هر چیز جز خدا",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-312",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "اعانت",
+    "wordPlain": "اعانت",
+    "meaning": "یاری دادن، یاری",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-313",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "افسرده",
+    "wordPlain": "افسرده",
+    "meaning": "منجمد، سرمازده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-314",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "اکناف",
+    "wordPlain": "اکناف",
+    "meaning": "جِ کَنَف، اطراف، کناره‌ها",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-315",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "اولیٰ",
+    "wordPlain": "اولی",
+    "meaning": "شایسته؛ اولی تر: شایسته تر (با آنکه «اولی» خود صفت تفضیلی است؛ در گذشته به آن «تر» افزوده.) اند",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-316",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "تجرید",
+    "wordPlain": "تجرید",
+    "meaning": "در لغت به معنای تنهایی گزیدن؛ ترک گناهان و اعراض از امور دنیوی و تقرّب به خداوند؛ در اصطلاح تصوّف، خالی شدن قلب سالک از آنچه جز خداست.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-317",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "تَعَب",
+    "wordPlain": "تعب",
+    "meaning": "رنج و سختی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-318",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "تفرید",
+    "wordPlain": "تفرید",
+    "meaning": "دل خود را متوجّه حق کردن، دل از علایق بریدن و خواست خود را فدای خواست ازلی کردن، فردشمردن و یگانه دانستن خدا؛ تفرید را عطّار در معنی گم شدن عارف در معروف به کار می‌برد؛ یعنی وقتی که در توحید غرق شد، آگاهی از این گمشدگی فارسی را گم کند و به فراموشی سپارد. 3",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-319",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "دعوی",
+    "wordPlain": "دعوی",
+    "meaning": "ادّعا، ادّعای خواستن یا داشتن چیزی؛ معنی و دعوی دو مفهوم متقابل و متضادند. معنی، حقیقتی است که نیاز به اثبات ندارد و دعوی لافی است تهی از معنی.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-320",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "زاد",
+    "wordPlain": "زاد",
+    "meaning": "توشه، خوردنی و آشامیدنی که در سفر همراه می بَرَند؛ سنّ و سال",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-321",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "سروش",
+    "wordPlain": "سروش",
+    "meaning": "پیام آور، فرشتۀ پیام آور",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-322",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "شگرف",
+    "wordPlain": "شگرف",
+    "meaning": "قوی، نیرومند",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L14-Q1",
+        "examDate": "دی ۹۸، دی ۱۴۰۲",
+        "lessonNum": 14
+      }
+    ]
+  },
+  {
+    "id": "G-323",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "شیدا",
+    "wordPlain": "شیدا",
+    "meaning": "عاشق، دلداده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-324",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "صدر",
+    "wordPlain": "صدر",
+    "meaning": "طرف بالای مجلس، جایی از اتاق و مانند آن که برای نشستن بزرگان مجلس اختصاص می‌یابد؛ مجازاً ارزش و اعتبار",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-325",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "کلان",
+    "wordPlain": "کلان",
+    "meaning": "دارای سنّ بیشتر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-326",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "گرم رو",
+    "wordPlain": "گرم رو",
+    "meaning": "مشتاق، به شتاب رونده و چالاک، کوشا",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-327",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "گِرده",
+    "wordPlain": "گرده",
+    "meaning": "قرص نان، نوعی نان",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-328",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "مخاصمت",
+    "wordPlain": "مخاصمت",
+    "meaning": "دشمنی، خصومت",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-329",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "مصاحبت",
+    "wordPlain": "مصاحبت",
+    "meaning": "هم نشینی، هم صحبت داشتن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-330",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "مقاالت",
+    "wordPlain": "مقاالت",
+    "meaning": "جِ مقالت، گفتارها، سخنان",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-331",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "گنج حکمت: کلان تر و اولی تر!",
+    "word": "وادی",
+    "wordPlain": "وادی",
+    "meaning": "سرزمین، صحرا و بیابان",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-332",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "روان خوانی",
+    "wordPlain": "روان خوانی",
+    "meaning": "ارمیا",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-333",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "آزگار",
+    "wordPlain": "آزگار",
+    "meaning": "زمانی دراز؛ ویژگیِ آنچه بلند و طولانی به نظر می‌آید.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-334",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "آسمان جُل",
+    "wordPlain": "آسمان جل",
+    "meaning": "کنایه از فقیر، بی چیز، بی خانمان؛ جُل: پوشش به معنای مطلق",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-335",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "استشاره",
+    "wordPlain": "استشاره",
+    "meaning": "رای زنی، مشورت، نظرخواهی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-336",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "استیصال",
+    "wordPlain": "استیصال",
+    "meaning": "ناچاری، درماندگی",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L16-Q9",
+        "examDate": "شهریور ۹۸",
+        "lessonNum": 16
+      }
+    ]
+  },
+  {
+    "id": "G-337",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "اطوار",
+    "wordPlain": "اطوار",
+    "meaning": "رفتار و یا سخنی ناخوشایند و ناهنجار",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-338",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "اعال",
+    "wordPlain": "اعال",
+    "meaning": "برتر، ممتاز، نفیس، برگزیده از هر چیز",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-339",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "امتناع",
+    "wordPlain": "امتناع",
+    "meaning": "خودداری، سر باز زدن از انجام کاری یا قبول کردن سخنی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-340",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "انضمام",
+    "wordPlain": "انضمام",
+    "meaning": "ضمیمه کردن؛ به انضمامِ: به ضمیمۀ، به همراهِ، به علاوۀ",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-341",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "بادی",
+    "wordPlain": "بادی",
+    "meaning": "آغاز (در اصل به معنیِ آغازکننده است)",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L16-Q3",
+        "examDate": "دی ۱۴۰۱",
+        "lessonNum": 16
+      }
+    ]
+  },
+  {
+    "id": "G-342",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "بحبوحه",
+    "wordPlain": "بحبوحه",
+    "meaning": "میان، وسط",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-343",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "بدقواره",
+    "wordPlain": "بدقواره",
+    "meaning": "آن که یا آنچه ظاهری زشت و نامتناسب دارد؛ بد ترکیب",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-344",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "بذله",
+    "wordPlain": "بذله",
+    "meaning": "شوخی، لطیفه",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-345",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "برجک",
+    "wordPlain": "برجک",
+    "meaning": "سازۀ چرخانی که روی تانک قرار دارد و به کمک آن می‌توان. جهت شلیک توپ را تغییر داد",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-346",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "بقُولات",
+    "wordPlain": "بقولات",
+    "meaning": "انواع دانه‌های خوراکی بعضی گیاهان مانند نخود و عدس، حبوبات",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-347",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "بلامعارض",
+    "wordPlain": "بلامعارض",
+    "meaning": "بی رقیب",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-348",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "بَلَّعتُ",
+    "wordPlain": "بلعت",
+    "meaning": "فروبُردم، بلعیدم؛ صرف کردنِ صیغۀ بَلَّعتُ: خوردن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-349",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "پتیاره",
+    "wordPlain": "پتیاره",
+    "meaning": "زشت و ترسناک",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-350",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "پرت وپال",
+    "wordPlain": "پرت وپال",
+    "meaning": "بیهوده، بی معنی؛ به این نوع ترکیب‌ها که در آنها لفظ دوم، اغلب بی معنی است و برای تأکید لفظ اوّل می‌آید، «مرکّب اِتباعی» یا «اِتباع» می‌گویند؛ پرت و پلا گفتن: بر زبان آوردن سخنان بی سر و ته و نامعقول",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-351",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "ترفیع",
+    "wordPlain": "ترفیع",
+    "meaning": "ارتقا یافتن، رتبه گرفتن",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L16-Q6",
+        "examDate": "دی ۱۴۰۰",
+        "lessonNum": 16
+      }
+    ]
+  },
+  {
+    "id": "G-352",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "تصدیق",
+    "wordPlain": "تصدیق",
+    "meaning": "تأییدکردن درستیِ حرف یا عملی، گواهی دادن به صحّت امری",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-353",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "تصنّعی",
+    "wordPlain": "تصنعی",
+    "meaning": "ساختگی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-354",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "تک و پوز",
+    "wordPlain": "تک و پوز",
+    "meaning": "دک و پوز، به طنز، ظاهر شخص به ویژه سروصورت",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-355",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "تنبوشه",
+    "wordPlain": "تنبوشه",
+    "meaning": "لولۀ سفالین یا سیمانی کوتاه که در زیرخاک یا میان دیوار می‌گذارند. تا آب از آن عبور کند",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-356",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "تیربار",
+    "wordPlain": "تیربار",
+    "meaning": "سلاح خودکار آتشین، سنگین تر و بزرگ تر از مسلسلِ دستی که به وسیلۀ نوار فشنگ تغذیه می‌شود؛ مسلسلِ سنگین",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-357",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "جبهه",
+    "wordPlain": "جبهه",
+    "meaning": "پیشانی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-358",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "جیر",
+    "wordPlain": "جیر",
+    "meaning": "نوعی چرم دبّاغی شده با سطح نرم و پرزدار که در تهیّۀ لباس، کفش، کیف و مانند آنها به کار می‌رود.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-359",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "چلمن",
+    "wordPlain": "چلمن",
+    "meaning": "آن که زودفریب می‌خورد، هالو؛ بی عُرضه، دست و پاچلفتی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-360",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "حضّار",
+    "wordPlain": "حضار",
+    "meaning": "آنان که در جایی یا مجلسی حضور دارند؛ حاضران",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-361",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "حلقوم",
+    "wordPlain": "حلقوم",
+    "meaning": "حلق و گلو",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-362",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "خرت و پرت",
+    "wordPlain": "خرت و پرت",
+    "meaning": "مجموعه ای از اشیا، وسایل و خرده ریزهای کم ارزش",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-363",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "خرخره",
+    "wordPlain": "خرخره",
+    "meaning": "گلو، حلقوم",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-364",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "خورد رفتن",
+    "wordPlain": "خورد رفتن",
+    "meaning": "ساییده شدن و از بین رفتن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-365",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "خمره",
+    "wordPlain": "خمره",
+    "meaning": "ظرفی به شکل خُم و کوچک تر از آن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-366",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "خفایا",
+    "wordPlain": "خفایا",
+    "meaning": "جِ خفیه، مخفیگاه؛ در خفایای ذهن: در جاهای پنهان ذهن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-367",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "خوش مشربی",
+    "wordPlain": "خوش مشربی",
+    "meaning": "خوش مشرب بودن؛ خوش معاشرتی و خوش صحبتی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-368",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "درزی",
+    "wordPlain": "درزی",
+    "meaning": "خیّاط",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-369",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "دوْری",
+    "wordPlain": "دوری",
+    "meaning": "بشقاب گردِ بزرگ معمولاً با لبۀ کوتاه",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-370",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "دیالق",
+    "wordPlain": "دیالق",
+    "meaning": "دراز و الغر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-371",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "سرسرا",
+    "wordPlain": "سرسرا",
+    "meaning": "محوّطه ای سقف دار در داخل خانه‌ها که درِ ورودی ساختمان به آن باز می شود و از آنجا به اتاق‌ها یا قسمت‌های دیگر می‌روند. (امروزه سرسرا را فرهنگستان به جای واژۀ بیگانۀ «هال» و همچنین واژه بیگانۀ «لابی» به تصویب رسانده است)",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-372",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "سکندری",
+    "wordPlain": "سکندری",
+    "meaning": "حالت انسان که بر اثر برخورد با مانع، کنترل خود را از دست بدهد و ممکن است به زمین بیفتد؛ سکندری خوردن: حالت سکندری برای کسی پیش آمدن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-373",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "شبان",
+    "wordPlain": "شبان",
+    "meaning": "چوپان",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-374",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "شخیص",
+    "wordPlain": "شخیص",
+    "meaning": "بزرگ و ارجمند",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-375",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "شرفیاب شدن",
+    "wordPlain": "شرفیاب شدن",
+    "meaning": "آمدن به نزد شخص محترم و عالی قدر، به حضور شخص محترمی رسیدن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-376",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "شش دانگ",
+    "wordPlain": "شش دانگ",
+    "meaning": "به طور کامل، تمام",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-377",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "شکوم",
+    "wordPlain": "شکوم",
+    "meaning": "شُگون؛ میمنت، خجستگی، چیزی را به فال نیک گرفتن؛ شکوم داشتن: فرخنده و مبارک بودن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-378",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "شیءٌ عُجابٌ",
+    "wordPlain": "شیء عجاب",
+    "meaning": "اشاره به آیۀ «اِنَّ هذٰا لَشَیءٌ عُجابٌ. (سورۀ ص / آیۀ 5)؛ معمولاً برای اشاره به امری شگفت به کار می‌رود.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-379",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "صلۀ ارحام",
+    "wordPlain": "صلۀ ارحام",
+    "meaning": "به دیدار خویشاوندان رفتن و از آنان احوالپرسی کردن",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L16-Q8",
+        "examDate": "دی ۹۹",
+        "lessonNum": 16
+      }
+    ]
+  },
+  {
+    "id": "G-380",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "عاریه",
+    "wordPlain": "عاریه",
+    "meaning": "آنچه به امانت بگیرند و پس از رفع نیاز آن را پس دهند.",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L16-Q7",
+        "examDate": "خرداد ۱۴۰۰",
+        "lessonNum": 16
+      }
+    ]
+  },
+  {
+    "id": "G-381",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "عااّلّمه",
+    "wordPlain": "عاالمه",
+    "meaning": "آن که دربارۀ رشته ای از معارف بشری دانش و آگاهی بسیار دارد.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-382",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "غلیان",
+    "wordPlain": "غلیان",
+    "meaning": "جوشش عواطف و احساسات، شدت هیجان عاطفی فارسی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-383",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "فغان",
+    "wordPlain": "فغان",
+    "meaning": "ناله و زاری، فریاد 3",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-384",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "قطعهً بعد أخریٰ",
+    "wordPlain": "قطعه بعد أخری",
+    "meaning": "تکّه ای بعد از تکّۀ دیگر",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-385",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "کاهدان",
+    "wordPlain": "کاهدان",
+    "meaning": "انبارِ کاه",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-386",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "کأن لم یکن شیئاً مذکوراً",
+    "wordPlain": "کأن لم یکن شیئا مذکورا",
+    "meaning": "بخشی از آیۀ اول سورۀ دهر است به معنی «چیزی قابل ذکر نبود»؛ در این داستان یعنی تمام خوراکی.‌ها سر به نیست شد",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-387",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "کبّاده",
+    "wordPlain": "کباده",
+    "meaning": "وسیله ای کمانی شکل در زورخانه از جنس آهن که در یک طرف آن رشته ای از زنجیر یا حلقه‌های آهنی متعدّد قرار دارد؛ کبّادۀ چیزی را کشیدن: ادّعای چیزی داشتن، خواستار چیزی بودن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-388",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "کتل",
+    "wordPlain": "کتل",
+    "meaning": "پشته، تپّه",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-389",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "کج و معوج",
+    "wordPlain": "کج و معوج",
+    "meaning": "به صورت خمیده، ناراست",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-390",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "کالشینکف",
+    "wordPlain": "کالشینکف",
+    "meaning": "سلاحی در انواع خودکار و نیمه خودکار، دارای دستگاه نشانه رَوی مکانیکی و دو نوع قنداق ثابت و تاشو؛ برگرفته از نام اسلحه. ساز روسی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-391",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "کَلک",
+    "wordPlain": "کلک",
+    "meaning": "آتشدانی از فلز یا سفال؛ کَلَک چیزی را کندن: خوردن یا نابودکردن چیزی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-392",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "کُنده",
+    "wordPlain": "کنده",
+    "meaning": "تنۀ بریده شدۀ درخت که شاخ و برگ آن قطع شده است؛ هیزم",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-393",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "لطیفه",
+    "wordPlain": "لطیفه",
+    "meaning": "گفتار نغز، مطلب نیکو، نکته ای باریک",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-394",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "ماسیدن",
+    "wordPlain": "ماسیدن",
+    "meaning": "کنایه از به انجام رسیدن، به ثمررسیدن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-395",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "ما یتعلّقُ به",
+    "wordPlain": "ما یتعلق به",
+    "meaning": "آنچه بدان وابسته است.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-396",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "مایحتوی",
+    "wordPlain": "مایحتوی",
+    "meaning": "آنچه درون چیزی است.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-397",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "متفرّعات",
+    "wordPlain": "متفرعات",
+    "meaning": "شاخه‌ها، شعبه‌ها (در متن به معنی متعلّقات به) کار رفته است",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-398",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "متکلّم وحده",
+    "wordPlain": "متکلم وحده",
+    "meaning": "آن که در جمعی تنها کسی باشد که سخن می‌گوید.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-399",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "مجلس آرا",
+    "wordPlain": "مجلس آرا",
+    "meaning": "آن که با حضور خود سبب رونق مجلس و شادی یا سرگرمی حاضران آن می‌شود؛ بزم آرا فارسی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-400",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "محظور",
+    "wordPlain": "محظور",
+    "meaning": "مانع و مجازاً گرفتاری و مشکل؛ در محظورگیر کردن: گرفتاری پیدا کردن، در مقابل امر ناخوشایند قرار گرفتن (املای این واژه به صورت محذور نیز آمده است)",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-401",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "محظوظ",
+    "wordPlain": "محظوظ",
+    "meaning": "بهره ور",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L16-Q1",
+        "examDate": "خرداد ۱۴۰۴",
+        "lessonNum": 16
+      }
+    ]
+  },
+  {
+    "id": "G-402",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "مخلّفات",
+    "wordPlain": "مخلفات",
+    "meaning": "چیزهایی که به یک مادۀ خوردنی اضافه می‌شود یا به عنوان چاشنی و مزه در کنار آن قرار می‌گیرد.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-403",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "مضغ",
+    "wordPlain": "مضغ",
+    "meaning": "جویدن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-404",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "معهود",
+    "wordPlain": "معهود",
+    "meaning": "عهدشده، شناخته شده، معمول",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-405",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "نامعقول",
+    "wordPlain": "نامعقول",
+    "meaning": "آنچه از روی عقل نیست؛ برخلاف عقل",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-406",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "واترقیدن",
+    "wordPlain": "واترقیدن",
+    "meaning": "تنزّل کردن، پس روی کردن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-407",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "وجنات",
+    "wordPlain": "وجنات",
+    "meaning": "جِ وجنه، صورت، چهره، رخساره",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-408",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "ولیمه",
+    "wordPlain": "ولیمه",
+    "meaning": "طعامی که در مهمانی و عروسی می‌دهند.",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L16-Q4",
+        "examDate": "خرداد ۱۴۰۱",
+        "lessonNum": 16
+      }
+    ]
+  },
+  {
+    "id": "G-409",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "هم قطار",
+    "wordPlain": "هم قطار",
+    "meaning": "هر یک از دو یا چند نفری که از نظر درجه، رتبه و یا موقعیت اجتماعی در یک ردیف هستند.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-410",
+    "lessonNum": 16,
+    "lessonTitle": "کباب غاز",
+    "sectionLabel": "درس شانزدهم: کباب غاز",
+    "word": "هویدا",
+    "wordPlain": "هویدا",
+    "meaning": "روشن، آشکار",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-411",
+    "lessonNum": 17,
+    "lessonTitle": "خاموشی‌ها",
+    "sectionLabel": "گنج حکمت: مسافر",
+    "word": "اخته",
+    "wordPlain": "اخته",
+    "meaning": "بیرون کشیده، برکشیده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-412",
+    "lessonNum": 17,
+    "lessonTitle": "خاموشی‌ها",
+    "sectionLabel": "گنج حکمت: مسافر",
+    "word": "دستاورد",
+    "wordPlain": "دستاورد",
+    "meaning": "نتیجه، پیامد، حاصل آنچه با تلاش به دست آید.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-413",
+    "lessonNum": 17,
+    "lessonTitle": "خاموشی‌ها",
+    "sectionLabel": "گنج حکمت: مسافر",
+    "word": "ذی حیات",
+    "wordPlain": "ذی حیات",
+    "meaning": "دارای حیات، زنده، جاندار",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-414",
+    "lessonNum": 17,
+    "lessonTitle": "خاموشی‌ها",
+    "sectionLabel": "گنج حکمت: مسافر",
+    "word": "سرحد",
+    "wordPlain": "سرحد",
+    "meaning": "مرز کرانه",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L17-Q1",
+        "examDate": "دی ۱۴۰۳",
+        "lessonNum": 17
+      }
+    ]
+  },
+  {
+    "id": "G-415",
+    "lessonNum": 17,
+    "lessonTitle": "خاموشی‌ها",
+    "sectionLabel": "گنج حکمت: مسافر",
+    "word": "غایی",
+    "wordPlain": "غایی",
+    "meaning": "منسوب به غایت، نهایی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-416",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "روان خوانی",
+    "wordPlain": "روان خوانی",
+    "meaning": "آخرین درس",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-417",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "ابّهت",
+    "wordPlain": "ابهت",
+    "meaning": "بزرگی و شکوه که سبب احترام یا ترس دیگران می‌شود.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-418",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "اعلان",
+    "wordPlain": "اعلان",
+    "meaning": "آشکارکردن چیزی و باخبرساختن مردم از آن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-419",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "اهتمام",
+    "wordPlain": "اهتمام",
+    "meaning": "کوشش، سعی، همّت گماشتن؛ ا هتمام ورزیدن در کاری: همّت گماشتن به انجام دادن آن",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L18-Q1",
+        "examDate": "شهریور ۱۴۰۳",
+        "lessonNum": 18
+      }
+    ]
+  },
+  {
+    "id": "G-420",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "بیشه",
+    "wordPlain": "بیشه",
+    "meaning": "زمینی که در آن به طور طبیعی گیاهان خودرو و درخت روییده باشد.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-421",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "تسکین",
+    "wordPlain": "تسکین",
+    "meaning": "آرامش، آرام کردن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-422",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "تناور",
+    "wordPlain": "تناور",
+    "meaning": "دارای پیکر بزرگ و قوی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-423",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "جلی",
+    "wordPlain": "جلی",
+    "meaning": "ویژگی خطّی که درشت و واضح باشد و از دور دیده شود.",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-424",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "سجایا",
+    "wordPlain": "سجایا",
+    "meaning": "جِ سجیه، خوها، خُلق‌ها و خصلت‌ها",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L18-Q3",
+        "examDate": "خرداد ۱۴۰۰",
+        "lessonNum": 18
+      }
+    ]
+  },
+  {
+    "id": "G-425",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "صحیفه",
+    "wordPlain": "صحیفه",
+    "meaning": "کتاب",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-426",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "عتاب",
+    "wordPlain": "عتاب",
+    "meaning": "سرزنش، ملامت، تندی",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L18-Q2",
+        "examDate": "خرداد ۱۴۰۲، دی ۱۴۰۲",
+        "lessonNum": 18
+      }
+    ]
+  },
+  {
+    "id": "G-427",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "غَر س",
+    "wordPlain": "غر س",
+    "meaning": "نشاندن و کاشتن درخت و گیاه",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-428",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "کتابت",
+    "wordPlain": "کتابت",
+    "meaning": "نوشتن، تحریر، خوشنویسی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-429",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "کفایت",
+    "wordPlain": "کفایت",
+    "meaning": "کافی، بسنده",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-430",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "متنبّه شدن",
+    "wordPlain": "متنبه شدن",
+    "meaning": "به زشتی عمل خود پی بردن و پندگرفتن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-431",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "مخیّله",
+    "wordPlain": "مخیله",
+    "meaning": "خیال، قوّۀ تخیّل، ذهن",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-432",
+    "lessonNum": 18,
+    "lessonTitle": "در کوچهٔ آفتاب",
+    "sectionLabel": "درس هجدهم: عشق جاودانی",
+    "word": "معمّر",
+    "wordPlain": "معمر",
+    "meaning": "سالخورده",
+    "source": "textbook",
+    "examAppearances": [
+      {
+        "questionId": "L18-Q4",
+        "examDate": "شهریور ۹۸",
+        "lessonNum": 18
+      }
+    ]
+  },
+  {
+    "id": "G-433",
+    "lessonNum": 19,
+    "lessonTitle": "نیایش",
+    "sectionLabel": "نیایش: لطف تو",
+    "word": "افسرده",
+    "wordPlain": "افسرده",
+    "meaning": "بی بهره از معنویت، بی ذوق و حال",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-434",
+    "lessonNum": 19,
+    "lessonTitle": "نیایش",
+    "sectionLabel": "نیایش: لطف تو",
+    "word": "جبین",
+    "wordPlain": "جبین",
+    "meaning": "پیشانی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-435",
+    "lessonNum": 19,
+    "lessonTitle": "نیایش",
+    "sectionLabel": "نیایش: لطف تو",
+    "word": "روایی",
+    "wordPlain": "روایی",
+    "meaning": "ارزش، اعتبار فارسی",
+    "source": "textbook",
+    "examAppearances": []
+  },
+  {
+    "id": "G-436",
+    "lessonNum": 1,
+    "lessonTitle": "شکرِ نعمت",
+    "sectionLabel": "واژگان امتحان نهایی — درس 1",
+    "word": "جیب",
+    "wordPlain": "جیب",
+    "meaning": "گریبان، یقه",
+    "source": "exam",
+    "examAppearances": [
+      {
+        "questionId": "L1-Q2",
+        "examDate": "شهریور ۱۴۰۲",
+        "lessonNum": 1
+      }
+    ]
+  },
+  {
+    "id": "G-437",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "واژگان امتحان نهایی — درس 9",
+    "word": "آویزان",
+    "wordPlain": "آویزان",
+    "meaning": "معلّق",
+    "source": "exam",
+    "examAppearances": [
+      {
+        "questionId": "L9-Q7",
+        "examDate": "شهریور ۱۴۰۰",
+        "lessonNum": 9
+      }
+    ]
+  },
+  {
+    "id": "G-438",
+    "lessonNum": 9,
+    "lessonTitle": "کویر",
+    "sectionLabel": "واژگان امتحان نهایی — درس 9",
+    "word": "تماشا",
+    "wordPlain": "تماشا",
+    "meaning": "نظاره",
+    "source": "exam",
+    "examAppearances": [
+      {
+        "questionId": "L9-Q8",
+        "examDate": "دی ۹۹",
+        "lessonNum": 9
+      }
+    ]
+  }
+]

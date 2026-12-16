@@ -1,0 +1,402 @@
+[
+  {
+    "id": "SP-1",
+    "lessonNum": 0,
+    "examDate": "خرداد ۱۴۰۳، شهریور ۱۴۰۲",
+    "sentenceBefore": "تو نمایندهٔ فضلی، تو سزاوار",
+    "sentenceAfter": ".",
+    "options": ["ثنایی", "سنایی"],
+    "correct": "ثنایی",
+    "explanation": "ثنا: ستایش و سپاس | سنایی: تخلص شاعر (سنایی غزنوی)"
+  },
+  {
+    "id": "SP-2",
+    "lessonNum": 1,
+    "examDate": "دی ۱۴۰۰",
+    "sentenceBefore": "همه از",
+    "sentenceAfter": "تو سرگشته و فرمانبردار.",
+    "options": ["بهر", "بحر"],
+    "correct": "بهر",
+    "explanation": "بهر: برای، به خاطر | بحر: دریا"
+  },
+  {
+    "id": "SP-3",
+    "lessonNum": 1,
+    "examDate": "خرداد ۹۹",
+    "sentenceBefore": "چه باک از موج",
+    "sentenceAfter": "آن را که باشد نوح کشتیبان؟",
+    "options": ["بحر", "بهر"],
+    "correct": "بحر",
+    "explanation": "بحر: دریا | بهر: برای، بهره"
+  },
+  {
+    "id": "SP-4",
+    "lessonNum": 1,
+    "examDate": "خرداد ۱۴۰۳",
+    "sentenceBefore": "سرور کاینات و مفخر موجودات و رحمت عالمیان و",
+    "sentenceAfter": "آدمیان.",
+    "options": ["صفوت", "سفوت"],
+    "correct": "صفوت",
+    "explanation": "صفوت (با «ص»): برگزیده و خالص"
+  },
+  {
+    "id": "SP-5",
+    "lessonNum": 1,
+    "examDate": "دی ۱۴۰۲",
+    "sentenceBefore": "منّت خدای را عزّ و جلّ که طاعتش موجب",
+    "sentenceAfter": "است.",
+    "options": ["قربت", "غربت"],
+    "correct": "قربت",
+    "explanation": "قربت: نزدیکی به خداوند | غربت: دوری از وطن"
+  },
+  {
+    "id": "SP-6",
+    "lessonNum": 1,
+    "examDate": "دی ۹۸",
+    "sentenceBefore": "هر نفسی که فرو می‌رود ممدّ",
+    "sentenceAfter": "است.",
+    "options": ["حیات", "حیاط"],
+    "correct": "حیات",
+    "explanation": "حیات: زندگی | حیاط: صحن خانه"
+  },
+  {
+    "id": "SP-7",
+    "lessonNum": 1,
+    "examDate": "خرداد ۹۹",
+    "sentenceBefore": "به امید اجابت دست",
+    "sentenceAfter": "به درگاه حق بردارد.",
+    "options": ["انابت", "عنابت"],
+    "correct": "انابت",
+    "explanation": "انابت: بازگشت به سوی خدا، توبه"
+  },
+  {
+    "id": "SP-8",
+    "lessonNum": 1,
+    "examDate": "شهریور ۱۴۰۰",
+    "sentenceBefore": "تخم خرمایی به تربیتش نخل",
+    "sentenceAfter": "گشته.",
+    "options": ["باسق", "باثق"],
+    "correct": "باسق",
+    "explanation": "باسق (با «س»): بلند و بالیده"
+  },
+  {
+    "id": "SP-9",
+    "lessonNum": 2,
+    "examDate": "شهریور ۱۴۰۱",
+    "sentenceBefore": "چو عاجز گشت خسرو در جوابش / نیامد بیش پرسیدن",
+    "sentenceAfter": ".",
+    "options": ["صوابش", "ثوابش"],
+    "correct": "صوابش",
+    "explanation": "صواب: درست و مصلحت | ثواب: پاداش کار نیک"
+  },
+  {
+    "id": "SP-10",
+    "lessonNum": 2,
+    "examDate": "خرداد ۹۸",
+    "sentenceBefore": "گفت: از",
+    "sentenceAfter": "غرامت جامه‌ات بیرون کنم.",
+    "options": ["بهر", "بحر"],
+    "correct": "بهر",
+    "explanation": "بهر: برای | بحر: دریا"
+  },
+  {
+    "id": "SP-11",
+    "lessonNum": 2,
+    "examDate": "شهریور ۱۴۰۱",
+    "sentenceBefore": "از بهر تو",
+    "sentenceAfter": "بار ملامت بکشم / گر بشکنم این عهد غرامت بکشم.",
+    "options": ["صد", "سد"],
+    "correct": "صد",
+    "explanation": "صد: عدد ۱۰۰ | سد: مانع، بند آب"
+  },
+  {
+    "id": "SP-12",
+    "lessonNum": 2,
+    "examDate": "خرداد ۱۴۰۲",
+    "sentenceBefore": "گر بشکنم این عهد",
+    "sentenceAfter": "بکشم.",
+    "options": ["غرامت", "قرامت"],
+    "correct": "غرامت",
+    "explanation": "غرامت (با «غ»): تاوان و جبران خسارت"
+  },
+  {
+    "id": "SP-13",
+    "lessonNum": 3,
+    "examDate": "شهریور ۱۴۰۳",
+    "sentenceBefore": "خانه‌ای کاو شود از دست اجانب آباد / ز اشک ویران کنش آن خانه که بیت‌الـ",
+    "sentenceAfter": "است.",
+    "options": ["حزن", "هزن"],
+    "correct": "حزن",
+    "explanation": "بیت‌الحزن: ماتمکده، خانهٔ غم و اندوه"
+  },
+  {
+    "id": "SP-14",
+    "lessonNum": 5,
+    "examDate": "خرداد ۱۴۰۱",
+    "sentenceBefore": "دشمن",
+    "sentenceAfter": "است که توی این دشت وسیع به ما برسد.",
+    "options": ["عنقریب", "عن‌غریب"],
+    "correct": "عنقریب",
+    "explanation": "عنقریب (با «ق»): به‌زودی، در آیندهٔ نزدیک"
+  },
+  {
+    "id": "SP-15",
+    "lessonNum": 5,
+    "examDate": "دی ۱۴۰۱",
+    "sentenceBefore": "گاهی می‌ایستد و علف و",
+    "sentenceAfter": "را پوزه می‌زند.",
+    "options": ["خاری", "خواری"],
+    "correct": "خاری",
+    "explanation": "خار: تیغ گیاه | خوار: پست و ذلیل"
+  },
+  {
+    "id": "SP-16",
+    "lessonNum": 5,
+    "examDate": "شهریور ۱۴۰۲",
+    "sentenceBefore": "تا وارهی از دم",
+    "sentenceAfter": "/ وین مردم نحس دیومانند.",
+    "options": ["ستوران", "سطوران"],
+    "correct": "ستوران",
+    "explanation": "ستور (با «ت»): چهارپا، اسب و الاغ | سطور: جمع سطر"
+  },
+  {
+    "id": "SP-17",
+    "lessonNum": 5,
+    "examDate": "خرداد ۱۴۰۳",
+    "sentenceBefore": "از آتش دل برون فرستد / آن",
+    "sentenceAfter": "و خروش و نالهٔ زار.",
+    "options": ["ضجّه", "ذجه"],
+    "correct": "ضجّه",
+    "explanation": "ضجّه (با «ض»): فریاد و نالهٔ بلند"
+  },
+  {
+    "id": "SP-18",
+    "lessonNum": 6,
+    "examDate": "خرداد ۱۴۰۲",
+    "sentenceBefore": "تن ز جان و جان ز تن",
+    "sentenceAfter": "نیست / لیک کس را دید جان دستور نیست.",
+    "options": ["مستور", "مسطور"],
+    "correct": "مستور",
+    "explanation": "مستور (با «ت»): پوشیده و پنهان | مسطور (با «ط»): نوشته‌شده"
+  },
+  {
+    "id": "SP-19",
+    "lessonNum": 1,
+    "examDate": "خرداد ۱۴۰۳",
+    "sentenceBefore": "واصفان حلیهٔ جمالش به تحیّر",
+    "sentenceAfter": ".",
+    "options": ["منسوب", "منصوب"],
+    "correct": "منسوب",
+    "explanation": "منسوب (با «س»): نسبت‌داده‌شده | منصوب (با «ص»): گمارده‌شده به مقامی"
+  },
+  {
+    "id": "SP-20",
+    "lessonNum": 6,
+    "examDate": "دی ۱۴۰۰",
+    "sentenceBefore": "سینه خواهم شرحه‌شرحه از",
+    "sentenceAfter": "/ تا بگویم شرح درد اشتیاق.",
+    "options": ["فراق", "فراغ"],
+    "correct": "فراق",
+    "explanation": "فراق (با «ق»): جدایی و دوری | فراغ (با «غ»): آسودگی و فراغت"
+  },
+  {
+    "id": "SP-21",
+    "lessonNum": 6,
+    "examDate": "خرداد ۱۴۰۴",
+    "sentenceBefore": "همچو نی زهری و",
+    "sentenceAfter": "کی دید؟ / همچو نی دمساز و مشتاقی کی دید؟",
+    "options": ["تریاقی", "طریاقی"],
+    "correct": "تریاقی",
+    "explanation": "تریاق (با «ت»): پادزهر"
+  },
+  {
+    "id": "SP-22",
+    "lessonNum": 7,
+    "examDate": "شهریور ۱۴۰۳",
+    "sentenceBefore": "پادشاه حُسن بر",
+    "sentenceAfter": "و اورنگ فرمانروایی نشسته بود.",
+    "options": ["سریر", "صریر"],
+    "correct": "سریر",
+    "explanation": "سریر (با «س»): تخت پادشاهی | صریر (با «ص»): صدای قلم یا در"
+  },
+  {
+    "id": "SP-23",
+    "lessonNum": 8,
+    "examDate": "دی ۱۴۰۱",
+    "sentenceBefore": "در این شهر کهن،",
+    "sentenceAfter": "و بناهای تاریخی فراوانی دیده می‌شود.",
+    "options": ["عمارت", "امارت"],
+    "correct": "عمارت",
+    "explanation": "عمارت (با «ع»): ساختمان و بنا | امارت (با «ا»): فرمانروایی"
+  },
+  {
+    "id": "SP-24",
+    "lessonNum": 6,
+    "examDate": "شهریور ۱۴۰۲",
+    "sentenceBefore": "سرّ من از نالهٔ من دور نیست / لیک چشم و گوش را آن نور نیست؛ محرم این",
+    "sentenceAfter": "پیدا نمی‌شود.",
+    "options": ["اسرار", "اصرار"],
+    "correct": "اسرار",
+    "explanation": "اسرار (با «س»): جمع سرّ، رازها | اصرار (با «ص»): پافشاری"
+  },
+  {
+    "id": "SP-25",
+    "lessonNum": 8,
+    "examDate": "خرداد ۱۴۰۲",
+    "sentenceBefore": "برای خرید",
+    "sentenceAfter": "و حبوبات به بازار رفتند.",
+    "options": ["بقولات", "بغولات"],
+    "correct": "بقولات",
+    "explanation": "بقولات (با «ق»): سبزیجات و حبوبات"
+  },
+  {
+    "id": "SP-26",
+    "lessonNum": 9,
+    "examDate": "دی ۱۴۰۲",
+    "sentenceBefore": "در دل کویر، آسمان پر از",
+    "sentenceAfter": "و درخشش ستارگان است.",
+    "options": ["تلالؤ", "تلالو"],
+    "correct": "تلالؤ",
+    "explanation": "تلألؤ: درخشیدن و تابیدن نور"
+  },
+  {
+    "id": "SP-27",
+    "lessonNum": 9,
+    "examDate": "خرداد ۱۴۰۳",
+    "sentenceBefore": "کویر، این",
+    "sentenceAfter": "پهناور و خاموش، پر از راز است.",
+    "options": ["عرصه", "ارصه"],
+    "correct": "عرصه",
+    "explanation": "عرصه (با «ع» و «ص»): میدان و پهنه"
+  },
+  {
+    "id": "SP-28",
+    "lessonNum": 11,
+    "examDate": "شهریور ۱۴۰۰",
+    "sentenceBefore": "دل را از هرگونه",
+    "sentenceAfter": "و تردید پاک کن.",
+    "options": ["شبهه", "شبه"],
+    "correct": "شبهه",
+    "explanation": "شبهه: شک و تردید | شِبه: مانند و همسان"
+  },
+  {
+    "id": "SP-29",
+    "lessonNum": 12,
+    "examDate": "خرداد ۱۴۰۳",
+    "sentenceBefore": "که دوزخ مرا زین سخن گشت",
+    "sentenceAfter": ".",
+    "options": ["خوار", "خار"],
+    "correct": "خوار",
+    "explanation": "خوار: ناچیز، آسان و پست | خار: تیغ گیاه"
+  },
+  {
+    "id": "SP-30",
+    "lessonNum": 16,
+    "examDate": "خرداد ۹۸",
+    "sentenceBefore": "بزنید خودتان را به ناخوشی و بگویید طبیب",
+    "sentenceAfter": "کرده است.",
+    "options": ["قدغن", "غدقن"],
+    "correct": "قدغن",
+    "explanation": "قدغن (ق + د + غ + ن): ممنوع و سفارش اکید"
+  },
+  {
+    "id": "SP-31",
+    "lessonNum": 12,
+    "examDate": "دی ۱۴۰۱",
+    "sentenceBefore": "از آن پس چنین گفت کاووس شاه / که بی",
+    "sentenceAfter": "نتوان سپردن به راه.",
+    "options": ["گواه", "گوا"],
+    "correct": "گواه",
+    "explanation": "گواه: شاهد و دلیل"
+  },
+  {
+    "id": "SP-32",
+    "lessonNum": 13,
+    "examDate": "شهریور ۱۴۰۰",
+    "sentenceBefore": "شیرمرد عرصهٔ",
+    "sentenceAfter": "هول / پور زال زر.",
+    "options": ["ناوردهای", "نآوردهای"],
+    "correct": "ناوردهای",
+    "explanation": "ناورد: نبرد و جنگ"
+  },
+  {
+    "id": "SP-33",
+    "lessonNum": 13,
+    "examDate": "خرداد ۱۴۰۲",
+    "sentenceBefore": "آنگاه",
+    "sentenceAfter": "خبردار شده بود که نقشهٔ شومی در کار است.",
+    "options": ["شستش", "شصتش"],
+    "correct": "شستش",
+    "explanation": "شست (با «س»): انگشت شست | شصت (با «ص»): عدد ۶۰"
+  },
+  {
+    "id": "SP-34",
+    "lessonNum": 16,
+    "examDate": "دی ۱۴۰۱",
+    "sentenceBefore": "ترس و نگرانی بر همهٔ اهل خانه",
+    "sentenceAfter": "شده بود.",
+    "options": ["غالب", "قالب"],
+    "correct": "غالب",
+    "explanation": "غالب (با «غ»): چیره و پیروز | قالب (با «ق»): کالبد، فرم و شکل"
+  },
+  {
+    "id": "SP-35",
+    "lessonNum": 14,
+    "examDate": "شهریور ۱۴۰۲",
+    "sentenceBefore": "در وادی استغنا،",
+    "sentenceAfter": "و بی‌نیازی بر همه چیز چیره می‌شود.",
+    "options": ["استغنا", "استقنا"],
+    "correct": "استغنا",
+    "explanation": "استغنا (با «غ»): بی‌نیازی"
+  },
+  {
+    "id": "SP-36",
+    "lessonNum": 16,
+    "examDate": "خرداد ۱۴۰۳",
+    "sentenceBefore": "در خانهٔ ما",
+    "sentenceAfter": "و وسایل پذیرایی کم بود.",
+    "options": ["اثاث", "اساس"],
+    "correct": "اثاث",
+    "explanation": "اثاث (با «ث»): لوازم و اسباب خانه | اساس (با «س»): پایه و بنیان"
+  },
+  {
+    "id": "SP-37",
+    "lessonNum": 16,
+    "examDate": "دی ۱۴۰۲",
+    "sentenceBefore": "عموجان با",
+    "sentenceAfter": "و شتاب وارد اتاق شد.",
+    "options": ["غیظ", "غیز"],
+    "correct": "غیظ",
+    "explanation": "غیظ (با «غ» و «ظ»): خشم و عصبانیت شدید"
+  },
+  {
+    "id": "SP-38",
+    "lessonNum": 17,
+    "examDate": "خرداد ۱۴۰۳",
+    "sentenceBefore": "دیگر در آن جزیره هیچ",
+    "sentenceAfter": "نفس نمی‌کشد.",
+    "options": ["ذی‌حیاتی", "زی‌حیاتی"],
+    "correct": "ذی‌حیاتی",
+    "explanation": "ذی‌حیات (با «ذ»): دارای زندگی، موجود زنده"
+  },
+  {
+    "id": "SP-39",
+    "lessonNum": 16,
+    "examDate": "شهریور ۱۴۰۲",
+    "sentenceBefore": "دلش از شدّت اندوه و خشم در",
+    "sentenceAfter": "و خروش بود.",
+    "options": ["غلیان", "قلیان"],
+    "correct": "غلیان",
+    "explanation": "غَلَیان (با «غ»): جوشش و هیجان شدید | قَلیان (با «ق»): وسیلهٔ دود کردن تنباکو"
+  },
+  {
+    "id": "SP-40",
+    "lessonNum": 1,
+    "examDate": "شهریور ۱۴۰۳",
+    "sentenceBefore": "صوفیان با",
+    "sentenceAfter": "و ردا در مجلس حاضر شدند.",
+    "options": ["طیلسان", "تیلسان"],
+    "correct": "طیلسان",
+    "explanation": "طیلسان (با «ط»): ردای گشاد و بلند که بر دوش می‌افکندند"
+  }
+]

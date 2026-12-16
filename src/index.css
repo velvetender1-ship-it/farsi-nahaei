@@ -1,0 +1,286 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+/* ==========================================================================
+   Handwritten InDesign-Grade Web App Skin (Notelia Studio v2.2)
+   3 Themes (Light Paper, Sepia, Dark) + 4 Live Font Presets + Print Ready
+   ========================================================================== */
+
+:root,
+html[data-theme="light"] {
+  --hw-desk: #E6DAC3;
+  --hw-paper: #FFFDF6;
+  --hw-paper-warm: #FAF4E4;
+  --hw-line: #DCEAF5;
+  --hw-line-strong: #C7DCED;
+  --hw-margin: #EC938B;
+  --hw-ink: #1E3A8A;
+  --hw-ink-dark: #152961;
+  --hw-ink-soft: #D9E3F8;
+  --hw-text: #222C42;
+  --hw-muted: #5A6782;
+  --hw-red: #C92A2A;
+  --hw-red-soft: #FCE5E5;
+  --hw-hl: #FFF176;
+  --hw-yellow: #FFE680;
+  --hw-yellow-soft: #FFF7D6;
+  --hw-pink-soft: #FDECEF;
+  --hw-green-soft: #EAF6EE;
+  --hw-green-ink: #1F6B3B;
+  --hw-blue-soft: #EDF4FE;
+  --hw-purple-soft: #F3ECFA;
+  --hw-orange-soft: #FFF0DF;
+  --hw-orange-ink: #A64B00;
+  --hw-shadow: #D4C6AC;
+
+  --r1: 16px 6px 16px 6px;
+  --r2: 6px 16px 6px 16px;
+  --font-body: "IRSB_FaOnly", "KahMix", "IRSB_MathSym", "Segoe UI", Tahoma, sans-serif;
+  --font-head: "KahHead", "IRSB_FaOnly", "IRSB_MathSym", "Segoe UI", sans-serif;
+  --font-mono: "KahMix", "IRSB_MathSym", monospace;
+}
+
+html[data-theme="sepia"] {
+  --hw-desk: #D9C8A6;
+  --hw-paper: #FAF2DE;
+  --hw-paper-warm: #F3E7CB;
+  --hw-line: #DFD8C8;
+  --hw-line-strong: #CEC3AC;
+  --hw-margin: #DC867E;
+  --hw-ink: #253B75;
+  --hw-ink-dark: #1A2954;
+  --hw-ink-soft: #E5DEC9;
+  --hw-text: #2B2419;
+  --hw-muted: #615747;
+  --hw-red: #B82929;
+  --hw-red-soft: #F6DFD9;
+  --hw-hl: #F6E06B;
+  --hw-yellow: #F2D76D;
+  --hw-yellow-soft: #F6ECC7;
+  --hw-pink-soft: #F5E3DF;
+  --hw-green-soft: #E5EFE0;
+  --hw-green-ink: #245B35;
+  --hw-blue-soft: #E4ECF2;
+  --hw-purple-soft: #ECE3EF;
+  --hw-orange-soft: #F5E5D0;
+  --hw-orange-ink: #8C4008;
+  --hw-shadow: #C7B590;
+}
+
+html[data-theme="dark"] {
+  --hw-desk: #141720;
+  --hw-paper: #1C2130;
+  --hw-paper-warm: #232A3C;
+  --hw-line: #2C3447;
+  --hw-line-strong: #3E485F;
+  --hw-margin: #A8645E;
+  --hw-ink: #C7A37E;
+  --hw-ink-dark: #E2C6A8;
+  --hw-ink-soft: #2D3549;
+  --hw-text: #ECE8E1;
+  --hw-muted: #8D9FA6;
+  --hw-red: #E07A73;
+  --hw-red-soft: #332026;
+  --hw-hl: #4A3C28;
+  --hw-yellow: #C7A37E;
+  --hw-yellow-soft: #292522;
+  --hw-pink-soft: #302229;
+  --hw-green-soft: #1D2D2A;
+  --hw-green-ink: #88C2AA;
+  --hw-blue-soft: #242E42;
+  --hw-purple-soft: #2A273D;
+  --hw-orange-soft: #31281E;
+  --hw-orange-ink: #DCB68E;
+  --hw-shadow: #0B0D14;
+}
+
+html[data-theme="dark"] .studio-bar {
+  background: #141720;
+  border-bottom-color: #C7A37E;
+}
+
+html[data-theme="dark"] .hw-card,
+html[data-theme="dark"] .hw-sheet,
+html[data-theme="dark"] .hw-sheet-ruled {
+  border-color: #3E485F;
+}
+
+html[data-theme="dark"] .hw-btn {
+  border-color: #C7A37E;
+  color: #E2C6A8;
+}
+
+html[data-theme="dark"] .hw-btn-primary {
+  background-color: #C7A37E;
+  border-color: #C7A37E;
+  color: #141720;
+}
+
+html[data-theme="dark"] .hw-btn-primary:hover {
+  background-color: #D8B794;
+}
+
+/* Font Pairing Presets */
+body[data-font-preset="kahroba-iransans"] {
+  --font-head: "KahHead", "IRSB_FaOnly", "IRSB_MathSym", "Segoe UI", sans-serif;
+  --font-body: "IRSB_FaOnly", "KahMix", "IRSB_MathSym", "Segoe UI", sans-serif;
+}
+body[data-font-preset="nozha-iransans"] {
+  --font-head: "Nozha2", "KahHead", sans-serif;
+  --font-body: "IRSB_FaOnly", "KahMix", "Segoe UI", sans-serif;
+}
+body[data-font-preset="kahroba-nazanin"] {
+  --font-head: "KahHead", "BNazanin", serif;
+  --font-body: "BNazanin", "KahMix", serif;
+}
+body[data-font-preset="sahel-vazir"] {
+  --font-head: "Sahel", "Vazirmatn", sans-serif;
+  --font-body: "Vazirmatn", Tahoma, sans-serif;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+  text-align: right;
+  font-family: var(--font-body);
+  background-color: var(--hw-desk);
+  color: var(--hw-text);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+input, textarea, select, article, p, td, th {
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+input[type="text"], textarea, select {
+  text-align: right;
+}
+
+.font-head {
+  font-family: var(--font-head);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+/* Studio Bar (Top InDesign Toolbar) */
+.studio-bar {
+  background: #1B243B;
+  color: #FFFDF5;
+  border-bottom: 3px solid var(--hw-margin);
+}
+
+/* Main Notebook Paper Sheet */
+.hw-sheet {
+  background-color: var(--hw-paper);
+  border: 2.5px solid var(--hw-ink);
+  border-radius: 18px 8px 18px 8px;
+  box-shadow: 7px 9px 0 var(--hw-shadow);
+}
+
+.hw-sheet-ruled {
+  background-color: var(--hw-paper);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 31px,
+    var(--hw-line) 31px,
+    var(--hw-line) 32px
+  );
+  border: 2.5px solid var(--hw-ink);
+  border-radius: 18px 8px 18px 8px;
+  box-shadow: 7px 9px 0 var(--hw-shadow);
+}
+
+/* Individual Handwritten Card */
+.hw-card {
+  background-color: var(--hw-paper);
+  border: 2px solid var(--hw-ink);
+  border-radius: var(--r1);
+  box-shadow: 4px 5px 0 var(--hw-shadow);
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.hw-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 5px 7px 0 var(--hw-shadow);
+}
+
+.hw-card-soft {
+  background-color: var(--hw-paper-warm);
+  border: 1.5px solid var(--hw-line-strong);
+  border-radius: 14px 6px 14px 6px;
+}
+
+.hw-badge {
+  font-family: var(--font-head);
+  border: 1.5px solid var(--hw-ink);
+  border-radius: 999px;
+}
+
+.hw-mark {
+  background-color: var(--hw-hl);
+  color: var(--hw-text);
+  padding: 0 3px;
+  border-radius: 4px;
+}
+
+.hw-dashed-box {
+  background-color: var(--hw-yellow-soft);
+  border: 2px dashed var(--hw-ink);
+  border-radius: 14px 6px 14px 6px;
+}
+
+.hw-btn {
+  font-family: var(--font-head);
+  border: 2px solid var(--hw-ink);
+  border-radius: 10px 5px 10px 5px;
+  background-color: var(--hw-paper);
+  color: var(--hw-ink);
+  font-weight: 700;
+  transition: background-color 0.12s ease, transform 0.1s ease;
+  cursor: pointer;
+}
+.hw-btn:hover {
+  background-color: var(--hw-ink-soft);
+}
+.hw-btn-primary {
+  background-color: var(--hw-ink);
+  color: var(--hw-paper);
+}
+.hw-btn-primary:hover {
+  background-color: var(--hw-ink-dark);
+}
+
+/* Print / PDF Mode */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  html, body {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+  }
+  .hw-sheet, .hw-sheet-ruled, .hw-card {
+    box-shadow: none !important;
+    border-color: #1E3A8A !important;
+    break-inside: avoid;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(30, 58, 138, 0.28);
+  border-radius: 999px;
+}
